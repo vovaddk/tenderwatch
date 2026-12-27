@@ -1,0 +1,55 @@
+{{define "row"}}{{$r := .}}
+<li class="row {{if .Open}}row-{{urgent .T.TenderEnd}}{{else}}row-past{{end}}">
+  <div class="row-time">
+    {{if .T.TenderEnd}}<time datetime="{{iso .T.TenderEnd}}">{{if .Open}}{{clock .T.TenderEnd}}{{else}}{{when .T.TenderEnd}}{{end}}</time>{{end}}
+    {{if .Open}}{{if .T.TenderEnd}}<span class="row-left">{{left .T.TenderEnd}}</span>{{end}}{{else}}<span class="row-left">{{status .T.Status}}</span>{{end}}
+  </div>
+  <div class="row-main">
+    <h3 id="t-{{.T.ID}}"><a href="/tenders/{{.T.ID}}">{{line 220 .T.Title}}</a></h3>
+    <p class="meta">{{line 120 .T.Buyer.Name}}{{range $i, $x := regions .T}}{{if lt $i 2}} · {{region $x}}{{end}}{{end}}</p>
+    {{if .Why}}{{with index .Why 0}}<p class="why{{if not .Current}} why-old{{end}}"><b>{{line 60 .Rule}}</b> {{if .Current}}{{template "found" .Result.Reasons}}{{template "notes" .Result.Notes}}{{else}}{{t "why.old"}}{{end}}{{if gt (len $r.Why) 1}} <span class="more">{{t "why.more" (sub (len $r.Why) 1)}}</span>{{end}}</p>{{end}}{{else}}<p class="why why-old">{{t "why.none"}}</p>{{end}}
+    <p class="flags">{{if .Entry.Name}}<span class="tag">{{t "board.with" .Entry.Name}}</span>{{else if eq .Entry.State "taken"}}<span class="tag tag-warm">{{t "board.nobody"}}</span>{{end}}{{if .Recent}} <a class="tag tag-hot" href="/tenders/{{.T.ID}}#history">{{n "board.recent" .Recent}}</a>{{end}}{{if .Notes}} <a class="tag" href="/tenders/{{.T.ID}}#log">{{n "board.notes" .Notes}}</a>{{end}}</p>
+  </div>
+  <p class="row-sum">{{money .T.Value}}</p>
+  <div class="row-act">
+    {{if ne .Entry.State "taken"}}{{template "decide" dict "r" . "state" "taken" "class" "main" "key" "do.taken"}}{{end}}
+    {{if eq .Entry.State "new"}}{{template "decide" dict "r" . "state" "dismissed" "class" "" "key" "do.dismissed"}}{{else}}{{template "decide" dict "r" . "state" "new" "class" "" "key" "do.new"}}{{end}}
+  </div>
+</li>
+{{end}}
+
+{{define "decide"}}<form method="post" action="/tenders/{{.r.T.ID}}/decide">
+  <input type="hidden" name="version" value="{{.r.Entry.Version}}"><input type="hidden" name="state" value="{{.state}}"><input type="hidden" name="back" value="{{.r.Back}}">
+  {{if eq .state "taken"}}<input type="hidden" name="who" value="{{.r.Me}}">{{end}}
+  <button class="{{.class}}" aria-describedby="t-{{.r.T.ID}}">{{t .key}}</button></form>{{end}}
+
+{{define "main"}}{{$b := .Body}}{{$f := $b.Filter}}
+<div class="head">
+  <h1>{{t "nav.board"}}</h1>
+  <nav class="tabs" aria-label="{{t "board.tabs"}}"><ul>
+    {{range $b.Tabs}}<li><a href="{{$f.WithTab .}}"{{if eq . $f.Tab}} aria-current="page"{{end}}>{{t (printf "state.%s" .)}} <span class="count">{{index $b.Counts .}}</span></a></li>{{end}}
+  </ul></nav>
+</div>
+<search><form action="/" method="get" class="filter">
+  {{if ne $f.Tab "new"}}<input type="hidden" name="tab" value="{{$f.Tab}}">{{end}}
+  <div class="field grow"><label for="q">{{t "board.search"}}</label><input id="q" name="q" type="search" value="{{$f.Query}}" maxlength="200" autocorrect="off" autocapitalize="none" enterkeyhint="search"></div>
+  <div class="field"><label for="rule">{{t "board.rule"}}</label><select id="rule" name="rule"><option value="">{{t "board.any_rule"}}</option>{{range $b.Rules}}<option value="{{.ID}}"{{if eq .ID $f.Rule}} selected{{end}}>{{line 60 .Name}}</option>{{end}}</select></div>
+  <div class="field"><label for="who">{{t "tender.assignee"}}</label><select id="who" name="who"><option value="">{{t "board.anyone"}}</option>{{range $b.People}}<option value="{{.ID}}"{{if eq .ID $f.Assignee}} selected{{end}}>{{line 60 .Name}}</option>{{end}}</select></div>
+  {{if ne $f.Tab "taken"}}<div class="check"><input type="checkbox" id="past" name="past" value="1"{{if $f.Past}} checked{{end}}><label for="past">{{t "board.past"}}</label></div>{{end}}
+  <button>{{t "board.apply"}}</button>
+</form></search>
+{{range $b.Groups}}
+<section class="day{{if .Past}} day-past{{end}}">
+  <h2>{{if .Past}}<span class="day-word">{{t "board.closed"}}</span>{{else if .NoDate}}<span class="day-word">{{t "board.no_date"}}</span>{{else}}<span class="day-num">{{.Day.Day}}</span> <span class="day-word">{{.Month}}</span> <span class="day-week">{{.Weekday}}</span>{{end}}</h2>
+  <ol class="rows">{{range .Rows}}{{template "row" .}}{{end}}</ol>
+</section>
+{{else}}
+<div class="empty">
+  {{if $f.Narrowed}}<h2>{{t "board.empty_filter"}}</h2><p><a class="button" href="{{$f.Cleared}}">{{t "board.reset"}}</a></p>
+  {{else if not $b.HasRules}}<h2>{{t "board.empty_rules"}}</h2><p>{{t "board.empty_rules_hint"}}</p><p><a class="button main" href="/rules/new">{{t "rules.new"}}</a></p>
+  {{else}}<h2>{{t (printf "board.empty_%s" $f.Tab)}}</h2><p>{{t (printf "board.empty_%s_hint" $f.Tab)}}</p>{{end}}
+</div>
+{{end}}
+{{if and $b.HiddenPast (not $f.Past)}}<p class="quietly"><a href="{{$f.WithPast}}">{{n "board.hidden_past" $b.HiddenPast}}</a></p>{{end}}
+{{if or $b.Prev $b.Next}}<nav class="pages" aria-label="{{t "board.pages"}}">{{if $b.Prev}}<a class="button" rel="prev" href="{{$f.WithPage $b.Prev}}">{{t "board.prev"}}</a>{{end}} <span>{{t "board.page" $f.Page}}</span> {{if $b.Next}}<a class="button" rel="next" href="{{$f.WithPage $b.Next}}">{{t "board.next"}}</a>{{end}}</nav>{{end}}
+{{end}}

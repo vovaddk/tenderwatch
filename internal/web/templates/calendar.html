@@ -1,0 +1,19 @@
+{{define "event"}}<a class="ev ev-{{.Kind}}{{if .New}} ev-new{{end}}" href="/tenders/{{.T.ID}}"><time datetime="{{iso .At}}">{{clock .At}}</time> <span class="ev-kind">{{t (printf "ics.%s" .Kind)}}</span> <span class="ev-title">{{line 90 .T.Title}}</span>{{if .Who}} <span class="ev-who">{{line 40 .Who}}</span>{{end}}</a>{{end}}
+{{define "main"}}{{$b := .Body}}
+<div class="head"><h1>{{$b.Title}}</h1>
+<nav class="tabs" aria-label="{{t "calendar.scope"}}"><ul>
+  <li><a href="/calendar?month={{$b.Month}}"{{if eq $b.Scope "taken"}} aria-current="page"{{end}}>{{t "state.taken"}}</a></li>
+  <li><a href="/calendar?month={{$b.Month}}&amp;scope=mine"{{if eq $b.Scope "mine"}} aria-current="page"{{end}}>{{t "calendar.mine"}}</a></li>
+  <li><a href="/calendar?month={{$b.Month}}&amp;scope=all"{{if eq $b.Scope "all"}} aria-current="page"{{end}}>{{t "calendar.all"}}</a></li></ul></nav></div>
+<div class="buttons calnav">
+  <a class="button" rel="prev" href="/calendar?month={{$b.Prev}}&amp;scope={{$b.Scope}}">{{t "calendar.prev"}}</a>
+  <a class="button" rel="next" href="/calendar?month={{$b.Next}}&amp;scope={{$b.Scope}}">{{t "calendar.next"}}</a>
+  <a class="button" href="/calendar.ics?scope={{$b.Scope}}">{{t "calendar.download"}}</a>
+  <a href="/settings#calendar">{{t "calendar.subscribe"}}</a>
+</div>
+<table class="month"><caption class="hidden">{{$b.Title}}</caption>
+<thead><tr>{{range $b.Weekdays}}<th scope="col">{{.}}</th>{{end}}</tr></thead>
+<tbody>{{range $b.Weeks}}<tr>{{range .}}<td class="{{if .Outside}}outside{{end}}{{if .Today}} today{{end}}"><time class="date" datetime="{{.Date.Format "2006-01-02"}}"{{if .Today}} aria-current="date"{{end}}>{{.Date.Day}}</time>{{range .Events}}{{template "event" .}}{{end}}</td>{{end}}</tr>{{end}}</tbody></table>
+<ol class="agenda">{{range $b.Busy}}<li><h2><time datetime="{{.Date.Format "2006-01-02"}}">{{day .Date}}</time></h2>{{range .Events}}{{template "event" .}}{{end}}</li>{{end}}</ol>
+{{if not $b.Busy}}<p class="quietly">{{t "calendar.empty"}}</p>{{end}}
+{{end}}

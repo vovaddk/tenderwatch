@@ -1,0 +1,31 @@
+version: "2"
+
+linters:
+  default: standard # errcheck, govet, ineffassign, staticcheck, unused
+  enable:
+    - bodyclose
+    - contextcheck
+    - errorlint
+    - gosec
+    - misspell
+    - nilerr
+    - noctx
+    - rowserrcheck
+    - sqlclosecheck
+    - unconvert
+  settings:
+    errcheck:
+      exclude-functions:
+        - fmt.Fprint
+        - fmt.Fprintf
+        - fmt.Fprintln
+  exclusions:
+    presets:
+      - std-error-handling
+    rules:
+      # Tests and pretend servers open fixed files and throw answers away on purpose.
+      - path: (_test\.go$|^internal/(fake|harness|testdb|demo)/|^eval/)
+        linters: [errcheck, gosec, noctx, bodyclose]
+
+formatters:
+  enable: [gofmt]

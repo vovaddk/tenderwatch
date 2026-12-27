@@ -1,0 +1,784 @@
+{
+ "data": {
+  "description": "",
+  "date": "2026-12-24T10:00:10.536185+02:00",
+  "dateModified": "2026-12-24T10:00:10.536185+02:00",
+  "dateCreated": "2026-12-20T10:59:09.756832+02:00",
+  "tenderID": "UA-2026-12-20-000351-a",
+  "documents": [
+   {
+    "confidentiality": "public",
+    "documentType": "biddingDocuments",
+    "description": "SHA1:eaf05552525b600191c6202dda77c826e0e1b196;SHA2-384:a21e26319977717fe1eb0f9918e6c9e36ecfb43933a1e7ceb59e669b6d1f07063aeb9ede2661d8460355c0ed08353a94;Antivirus: ESET Antivirus",
+    "relatedItem": "241d083c5d0943979f0da048c98546f0",
+    "id": "17f0946c1da7404f8637b23929d65217",
+    "datePublished": "2026-12-20T10:59:15.792825+02:00",
+    "hash": "md5:24bf65f4f28305334af3e0b06750ec2c",
+    "title": "Оголошення.docx",
+    "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "url": "https://public-docs.prozorro.gov.ua/get/c74e4d923b7b4754904b83e9e10ccefe?Signature=FWX%2FIii%2B5z05nROBoA8qNKHl28emGs12vjL1%2FiNLeSPWyutZb9V7OqAR1rCxnf0USS3t5ON7L6%2Fq2LzQOzGkCg%3D%3D&KeyID=52462340",
+    "documentOf": "tender",
+    "dateModified": "2026-12-20T10:59:15.792825+02:00",
+    "language": "uk"
+   },
+   {
+    "confidentiality": "public",
+    "documentType": "contractProforma",
+    "description": "SHA1:f8f05def4bad00a046834c148472d8e12365c32a;SHA2-384:ea6500910ffe4885c9d4cd66b8502c555dfffa2c4732a0654c3092174fd436f462249072427f38f44dead7ff849c3b0e;Antivirus: ESET Antivirus",
+    "relatedItem": "241d083c5d0943979f0da048c98546f0",
+    "id": "de55e0ad91d947b89b5bd53084699d32",
+    "datePublished": "2026-12-20T10:59:15.792825+02:00",
+    "hash": "md5:bf8602f8a812db285bd7a6c6b96ff73d",
+    "title": "Додаток _2_Проект Договору.doc",
+    "format": "application/msword",
+    "url": "https://public-docs.prozorro.gov.ua/get/d79563c1aab649c89284ef3a16d83111?Signature=0TDQY%2BD4K8GGrwyD9sx3lnFIqA1CCpzfbJgjgIpmlwqgsDNO2YVSBhSoHuGcy5rOnxPAF86NrbadDW8pLjsXCg%3D%3D&KeyID=52462340",
+    "documentOf": "tender",
+    "dateModified": "2026-12-20T10:59:15.792825+02:00",
+    "language": "uk"
+   },
+   {
+    "confidentiality": "public",
+    "documentType": "technicalSpecifications",
+    "description": "SHA1:8320c4cbc0977ed47c7604df067cdba05924c860;SHA2-384:9a8b484882faa7aeecf21815361cc2a689fba39b4749dbf817b101b169327f1090ab8d41c0457aa0685ecdf477628b6e;Antivirus: ESET Antivirus",
+    "relatedItem": "241d083c5d0943979f0da048c98546f0",
+    "id": "840462ddac9445bb981e60cb8441e2f7",
+    "datePublished": "2026-12-20T10:59:15.792825+02:00",
+    "hash": "md5:40044df32abb86d7f08b72dded5c375b",
+    "title": "Додаток _1_Технiчнi_та_якiснi_характеристики.docx",
+    "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "url": "https://public-docs.prozorro.gov.ua/get/fccc7b775e4c419ca4251faba6d9dd52?Signature=FYo9%2Bhq8hyJyD1DSlHknkz%2BcrUae8I6oCBs39EJHwUsjfmHFOQhtJNoe1zCso107sZTjhtrA5RpGLjGovG3WBg%3D%3D&KeyID=52462340",
+    "documentOf": "tender",
+    "dateModified": "2026-12-20T10:59:15.792825+02:00",
+    "language": "uk"
+   },
+   {
+    "confidentiality": "public",
+    "documentType": "biddingDocuments",
+    "description": "SHA1:c744b652b36996869f7b9e43e47f06821e042d4a;SHA2-384:1716e197721827fb3e13a445895cf76fe3c5581a7a2c3508ea60983f619c82f16ba2518e083e3239e44180b511145787;Antivirus: ESET Antivirus",
+    "relatedItem": "241d083c5d0943979f0da048c98546f0",
+    "id": "20ad9e67bf8448a18a6b4255bc0ed2f4",
+    "datePublished": "2026-12-20T10:59:15.792825+02:00",
+    "hash": "md5:ed630bfbaefc94ba050d98674f959c74",
+    "title": "Додаток _3_ Форма пропозиції.docx",
+    "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "url": "https://public-docs.prozorro.gov.ua/get/59bbe34fcc1b41ea941edc0e2a3a71a6?Signature=76RY3bEqGk8en8bjVeopAQOjZ0zO56uDtmeNvodwNxt6AcXFDMtE47Lgz6pusNuNMK8yHKHqcZvGpeKND9WOCQ%3D%3D&KeyID=52462340",
+    "documentOf": "tender",
+    "dateModified": "2026-12-20T10:59:15.792825+02:00",
+    "language": "uk"
+   },
+   {
+    "confidentiality": "public",
+    "documentType": "evaluationCriteria",
+    "description": "SHA1:789ed42b9ba8de9f43bf1bb48f6b0c716d85dd19;SHA2-384:2914efa70b39b9b390754ee6e8e608eea0073238678593907cb2bd71c650f441581fc6f2007d054b2a6847ab984d95f0;Antivirus: ESET Antivirus",
+    "relatedItem": "241d083c5d0943979f0da048c98546f0",
+    "id": "16f1f4954fb14944b3a5fae0e42b7232",
+    "datePublished": "2026-12-20T10:59:15.792825+02:00",
+    "hash": "md5:8c5a457197ccda2d33ac31f4509813ff",
+    "title": "Додаток_4_Відсутність підстав.docx",
+    "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "url": "https://public-docs.prozorro.gov.ua/get/b02ff9c13ebd4d08aa6082d149a1c527?Signature=DHZKfYtyUuDhzmTt8xS3KBJpf0bD5OrB2fi23usLMC8LVFgCoLCpmU6hvzM6c1N32rqvMRNXw7KYgLp6weWBDA%3D%3D&KeyID=52462340",
+    "documentOf": "tender",
+    "dateModified": "2026-12-20T10:59:15.792825+02:00",
+    "language": "uk"
+   },
+   {
+    "confidentiality": "public",
+    "documentType": "technicalSpecifications",
+    "description": "SHA1:6503702636ebfd8c1a07bdf7b537202898c861ba;SHA2-384:2620090dd6f0b61011e1c9fba222b444973e5ad5a2fda2f9a22313539f086662bef66906f81c1a58a16882c4427b2901;Antivirus: ESET Antivirus",
+    "relatedItem": "c35fbac7ac9e4b9d82246d6454e0656c",
+    "id": "103a4b6096c04f549860ebb39235b236",
+    "datePublished": "2026-12-20T10:59:15.792825+02:00",
+    "hash": "md5:bd69eebbe2e665eda434714c6aaa0c97",
+    "title": "Додаток _1_Технiчнi_та_якiснi_характеристики (автоклав).docx",
+    "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "url": "https://public-docs.prozorro.gov.ua/get/f5967b2d79f8497f9cea3c8d02525b9c?Signature=Fx2aC9ly9lmYEJsukJxmxElUq%2B4vPVg4Burh4BAZAvafZKVw8GBtbzp4H8txwqlXmCGtbOJzl0JtJLfle6cICQ%3D%3D&KeyID=52462340",
+    "documentOf": "lot",
+    "dateModified": "2026-12-20T10:59:15.792825+02:00",
+    "language": "uk"
+   },
+   {
+    "confidentiality": "public",
+    "documentType": "technicalSpecifications",
+    "description": "SHA1:9b6bab9ef26638e156d67286198366c455aa8814;SHA2-384:d4527aee97e4b115a5b1de01504145cad26af3469c4d829e40fab2fb09e6192ba5bf43bbc065b94657efaff98347f690;Antivirus: ESET Antivirus",
+    "relatedItem": "f46190091da344be8609d92b59ce0f33",
+    "id": "f0248aab27cd42aa8fede558e809d717",
+    "datePublished": "2026-12-20T10:59:15.792825+02:00",
+    "hash": "md5:20613c0d996c406f8298bfca920e8487",
+    "title": "Додаток _1_Технiчнi_та_якiснi_характеристики (блендер).docx",
+    "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "url": "https://public-docs.prozorro.gov.ua/get/6200013afb32400d8082591109ec0fb8?Signature=ju%2BBj7c7kAWubQW1GdjKcgvnqQp371a%2FuILKIqy6TS7xurqMdqJ%2Fm0VDW7xiGTd2Je6j%2BDzTcptNJhuL8RVEDg%3D%3D&KeyID=52462340",
+    "documentOf": "lot",
+    "dateModified": "2026-12-20T10:59:15.792825+02:00",
+    "language": "uk"
+   },
+   {
+    "confidentiality": "public",
+    "documentType": "technicalSpecifications",
+    "description": "SHA1:22ff8f0f6f5813eaa6b4be639c5cafd637bfc447;SHA2-384:37e10b2fae02eb8facb3f2870687468aa4fdf4f54310978ab13cb3544fa0b041e4ffe088bab573c7c8485d2ba1b07e9f;Antivirus: ESET Antivirus",
+    "relatedItem": "137401c6fe9b4f04952e2992d5714bbd",
+    "id": "baf5814194ba4e9197830c9451c4a900",
+    "datePublished": "2026-12-20T10:59:15.792825+02:00",
+    "hash": "md5:72d004ab3e3cca0ac15f422581b1a48f",
+    "title": "Додаток _1_Технiчнi_та_якiснi_характеристики (м'ясорубка).docx",
+    "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "url": "https://public-docs.prozorro.gov.ua/get/7b3bdfc5ad0145b39b26aa59c2a3e38a?Signature=h1NOYqt5mFYaEMtp5X9%2BtwzXFit2wFtsNdUVHUitXPGHAd%2FJGmVMsWRdlZhAWc2y%2FsFuTzwr5D8W53kmIHSvCA%3D%3D&KeyID=52462340",
+    "documentOf": "lot",
+    "dateModified": "2026-12-20T10:59:15.792825+02:00",
+    "language": "uk"
+   },
+   {
+    "confidentiality": "public",
+    "documentType": "technicalSpecifications",
+    "description": "SHA1:8f647e8c401ddc12796b6f570860794cdc949f00;SHA2-384:602c0701f1ba6a5f2425bb4b2edd9cc333b53a092ab094dd2681f5f6eb6d05bb96fa55de21f56fc404d1773df7457f04;Antivirus: ESET Antivirus",
+    "relatedItem": "414ab1be90cf48f496363b8b795a39e4",
+    "id": "6a14b5ca4e934759a0ac93ce7056882e",
+    "datePublished": "2026-12-20T10:59:15.792825+02:00",
+    "hash": "md5:1e8a35a9f175f7c9ff99a3d0dbfb01c3",
+    "title": "Додаток _1_Технiчнi_та_якiснi_характеристики (шафа).docx",
+    "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "url": "https://public-docs.prozorro.gov.ua/get/ddf49d2b4a334b679a3901a68af42a1a?Signature=WsD6JO82QDeqQA0pzyMm2XeYY68NmXKkd07X7jHzZQ7iLt7yiv%2Bit5LSta%2Fk%2BZ4Oq6H01v5JUcc%2FFg5pfwVpBQ%3D%3D&KeyID=52462340",
+    "documentOf": "lot",
+    "dateModified": "2026-12-20T10:59:15.792825+02:00",
+    "language": "uk"
+   },
+   {
+    "confidentiality": "public",
+    "documentType": "technicalSpecifications",
+    "description": "SHA1:89586d963df133cc52f9b5bdd7c01b549eb62ebf;SHA2-384:6191646e654a8f953ffdaa0243d43e7bff2e553329140e047fdd7bd60f82c69e2c6205c3d8c90d6696a8946b755e4b83;Antivirus: ESET Antivirus",
+    "relatedItem": "0e124ed05f9b430fa28435e2a755a5e4",
+    "id": "941c26bd5db74975b0b250d58dac6d2d",
+    "datePublished": "2026-12-20T10:59:15.792825+02:00",
+    "hash": "md5:4196de50fb83ee0c1346c2231d42da2e",
+    "title": "Додаток _1_Технiчнi_та_якiснi_характеристики (слайсер).docx",
+    "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "url": "https://public-docs.prozorro.gov.ua/get/50b4ee601d314a42a73eecf814d7a78a?Signature=eq7jUbkb%2FXjm0aJjU%2BiGVw3buaN9Lvqsg0Z5I6OE8iM%2BiuVYWHqCyJfPnEDECypXwEVzilL8YASJCasQxIWVAw%3D%3D&KeyID=52462340",
+    "documentOf": "lot",
+    "dateModified": "2026-12-20T10:59:15.792825+02:00",
+    "language": "uk"
+   },
+   {
+    "confidentiality": "public",
+    "documentType": "technicalSpecifications",
+    "description": "SHA1:0d259a357b63e4179878dd839fb6ad2d9bb68dc5;SHA2-384:1d0b79ddbb8636d128a61aa491c40dcb14d9d6ea49a09acdbe8e6de17d6d2f627a5c052ffd0643b6cd37ad2f8e7b19a5;Antivirus: ESET Antivirus",
+    "relatedItem": "11270e2f72cc45508e836fb8d1c03098",
+    "id": "21338d3f2500467c8820de71743496bf",
+    "datePublished": "2026-12-20T10:59:15.792825+02:00",
+    "hash": "md5:783688ff1e3bbb1cec0aa478d3f9a57d",
+    "title": "Додаток _1_Технiчнi_та_якiснi_характеристики (дегідратор).docx",
+    "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "url": "https://public-docs.prozorro.gov.ua/get/930a6c76592842b5b6f7de77a72f2baf?Signature=NYUdL%2B7fWe2SzQvXlfwYqXgbqr%2FZIqaQrMWnevGPggGZzLi7bWZ%2F8%2B66kHnsHKPPoxrvMmj%2BhDcQkKulL9h8Bw%3D%3D&KeyID=52462340",
+    "documentOf": "lot",
+    "dateModified": "2026-12-20T10:59:15.792825+02:00",
+    "language": "uk"
+   },
+   {
+    "confidentiality": "public",
+    "documentType": "technicalSpecifications",
+    "description": "SHA1:0de4c5891f25cb6c6afcf2aaf44347b4e9dd3d75;SHA2-384:e20bee10f65d5051c4b26315db27167c410965bc71193ad21f040d84b4ee61c64bd628fcd8ad53c6fb9b2bc3da5ffa0f;Antivirus: ESET Antivirus",
+    "relatedItem": "6dcbc84b96fd432080dd01907bc89f30",
+    "id": "37fd489ce1ad424fb63535d48fcc656b",
+    "datePublished": "2026-12-20T10:59:15.792825+02:00",
+    "hash": "md5:de4160f9be4e5d231c72ad6f737e2432",
+    "title": "Додаток _1_Технiчнi_та_якiснi_характеристики (пакувальна машина).docx",
+    "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "url": "https://public-docs.prozorro.gov.ua/get/11e9f9f7f1a04624945116abceea86e8?Signature=qmJUKSJLzJNIqui80xwQJSh3aYfwDazu1msaTMqlVMjmpmvtp9OuZYBaYgCz514j%2Fk2E3I4ZL4qkHK7XgcqTDg%3D%3D&KeyID=52462340",
+    "documentOf": "lot",
+    "dateModified": "2026-12-20T10:59:15.792825+02:00",
+    "language": "uk"
+   },
+   {
+    "confidentiality": "public",
+    "documentType": "technicalSpecifications",
+    "description": "SHA1:6f81c0f59c00c917c947d45781aedd45678c18c8;SHA2-384:dbca73dd6a44892548ebb46f9c774290a27e023dd550270db9b3a87d0ab7397597b184b86db7424d97b8295d2d2296e6;Antivirus: ESET Antivirus",
+    "relatedItem": "038fe7fac3974303955e85ddb1ad5c94",
+    "id": "99acaeca55734c6a80ed1381d174f7de",
+    "datePublished": "2026-12-20T10:59:15.792825+02:00",
+    "hash": "md5:5fef1dba232266db3d55c8fb7fc7c08e",
+    "title": "Додаток _1_Технiчнi_та_якiснi_характеристики (ларь морозильний).docx",
+    "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "url": "https://public-docs.prozorro.gov.ua/get/e46db70d740a41c794c9f6e9aecdc2d0?Signature=xFprJdgcUfMEJNkLyPCmA1QUqf5OHgRAxbKudSoLygev1SF8%2BQFmSEtQkaxVtLxNzgvlIa2rDcW1fh8oWDWUCQ%3D%3D&KeyID=52462340",
+    "documentOf": "lot",
+    "dateModified": "2026-12-20T10:59:15.792825+02:00",
+    "language": "uk"
+   },
+   {
+    "confidentiality": "public",
+    "documentType": "technicalSpecifications",
+    "description": "SHA1:bb953209fd8c3a3183afa3f11263604bcc7b1bb2;SHA2-384:eae12a7676f23c47a1207f1689e9e5f8e5319549ad4df92fe136ad67bfb919b6c8d8d0833ffcecbc5197876536ad1d32;Antivirus: ESET Antivirus",
+    "relatedItem": "5caca8d23d7248979978b85522563f0d",
+    "id": "3dcb7a7b111e4d6b9b63b2d43776f041",
+    "datePublished": "2026-12-20T10:59:15.792825+02:00",
+    "hash": "md5:ea51162add0bb6b8ac19818804837d23",
+    "title": "Додаток _1_Технiчнi_та_якiснi_характеристики (піч параконв).docx",
+    "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "url": "https://public-docs.prozorro.gov.ua/get/b27a893f7ba640dfb66978cca9f571b0?Signature=Dei338YVO%2FnmAmhDW%2BydSKj7jdUcYWVBGF4WQWSyOL2zqHiqU4yMJ6skEZZ0EtKXSOLGP0lpfS0tuFWa%2BZB8AA%3D%3D&KeyID=52462340",
+    "documentOf": "lot",
+    "dateModified": "2026-12-20T10:59:15.792825+02:00",
+    "language": "uk"
+   },
+   {
+    "confidentiality": "public",
+    "documentType": "notice",
+    "description": "SHA1:52d44d2d61d3cd0230435bd7d6224e6760f1ea05;SHA2-384:8095977e2d8a0903fecb004a2ecc519891d0b4174ed2f5e94f6ac0a403f80b2c3c7b357ee09929e0bcb323344a87350b;Antivirus: ESET Antivirus",
+    "id": "7876cacc166b47b6b1967abb4d2f5e82",
+    "datePublished": "2026-12-20T11:00:45.437166+02:00",
+    "hash": "md5:0ce5eed4c454511854102691f1f2fdc0",
+    "title": "sign.p7s",
+    "format": "application/pkcs7-signature",
+    "url": "https://public-docs.prozorro.gov.ua/get/1d884b95077f467c98a07ff5c5cca6dc?Signature=7FHWah4sa5AzeW3myP4gZuWXeSx4rCv%2BZ95tlEGlgWX5RanBT0q%2FMRQHm1zNb28K7zZS%2BGJw79pOOJFgidoMAg%3D%3D&KeyID=52462340",
+    "documentOf": "tender",
+    "dateModified": "2026-12-20T11:00:45.646580+02:00",
+    "language": "uk"
+   }
+  ],
+  "status": "active.tendering",
+  "title": "Обладнання для закладу громадського харчування (мультилотова закупівля)",
+  "mainProcurementCategory": "goods",
+  "procurementMethod": "open",
+  "contractChangeRationaleTypes": {
+   "durationExtension": {
+    "description_en": "Extension of the period of the procurement contract duration and the term of obligations fulfilment regarding the transfer of goods, implementation of works and provision of services in case of documented objective circumstances that led to such extension, including circumstances of force majeure, delays in funding of procuring entitys expenditures, provided that such changes will not increase the sum of money specified in the procurement contract",
+    "title_en": "Clause 4, Part 5, Article 41",
+    "description_uk": "Продовження строку дії договору про закупівлю та строку виконання зобов’язань щодо передачі товару, виконання робіт, надання послуг у разі виникнення документально підтверджених об’єктивних обставин, що спричинили таке продовження, у тому числі обставин непереборної сили, затримки фінансування витрат замовника, за умови що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю",
+    "title_uk": "Пункт 4 частини 5 статті 41",
+    "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+    "scheme": "LAW922"
+   },
+   "fiscalYearExtension": {
+    "description_en": "Еffect of the procurement contract may be extended for a period sufficient for conduction of the procurement procedure/simplified procurement at the beginning of the next year in volume that does not exceed 20% of the sum specified in the initial procurement contract concluded in the previous year, if expenditures for achieving this goal are approved in the prescribed manner",
+    "title_en": "Part 6 of Article 41",
+    "description_uk": "Дія договору про закупівлю може бути продовжена на строк, достатній для проведення процедури закупівлі/спрощеної закупівлі на початку наступного року в обсязі, що не перевищує 20 відсотків суми, визначеної в початковому договорі про закупівлю, укладеному в попередньому році, якщо видатки на досягнення цієї цілі затверджено в установленому порядку",
+    "title_uk": "Частина 6 статті 41",
+    "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+    "scheme": "LAW922"
+   },
+   "priceClarification": {
+    "description_en": "Drawing up a contract price, specified in accordance with the approved project documentation for the purchase contract, specified in paragraph three of part one of this article",
+    "title_en": "Clause 2, Part 7, Article 41",
+    "description_uk": "Складання договірної ціни, уточненої відповідно до затвердженої проектної документації до договору про закупівлю, зазначеного в абзаці третьому частини першої цієї статті",
+    "title_uk": "Пункт 2 частини 7 статті 41",
+    "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+    "scheme": "LAW922"
+   },
+   "itemPriceVariation": {
+    "description_en": "An increase in the price per unit of goods by up to 10 percent in proportion to the increase in the market price of such goods in the event of fluctuations in the market price of such goods, provided that such a change does not lead to an increase in the amount specified in the procurement contract; - no more than once every 90 days from the date of signing the procurement contract/making changes to such a contract regarding an increase in the price per unit of goods. The restriction on the timing of changes in the price per unit of goods does not apply in cases of changes in the terms of the contract for the procurement of gasoline and diesel fuel, natural gas, and electricity",
+    "title_en": "Clause 2, Part 5, Article 41",
+    "description_uk": "Збільшення ціни за одиницю товару до 10 відсотків пропорційно збільшенню ціни такого товару на ринку у разі коливання ціни такого товару на ринку за умови, що така зміна не призведе до збільшення суми, визначеної в договорі про закупівлю, - не частіше ніж один раз на 90 днів з моменту підписання договору про закупівлю/внесення змін до такого договору щодо збільшення ціни за одиницю товару. Обмеження щодо строків зміни ціни за одиницю товару не застосовується у випадках зміни умов договору про закупівлю бензину та дизельного пального, природного газу та електричної енергії",
+    "title_uk": "Пункт 2 частини 5 статті 41",
+    "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+    "scheme": "LAW922"
+   },
+   "priceReduction": {
+    "description_en": "Аpproval of price changes in the procurement contract in the direction of reduction (without changing the quantity (volume) and quality of goods, works and services), including in case of fluctuations in the price of goods on the market",
+    "title_en": "Clause 5, Part 5, Article 41",
+    "description_uk": "Погодження зміни ціни в договорі про закупівлю в бік зменшення (без зміни кількості (обсягу) та якості товарів, робіт і послуг), у тому числі у разі коливання ціни товару на ринку",
+    "title_uk": "Пункт 5 частини 5 статті 41",
+    "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+    "scheme": "LAW922"
+   },
+   "qualityImprovement": {
+    "description_en": "Іmprovement of the item's quality, provided that such improvement will not increase the sum of money specified in the procurement contract",
+    "title_en": "Clause 3, Part 5, Article 41",
+    "description_uk": "Покращення якості предмета закупівлі, за умови що таке покращення не призведе до збільшення суми, визначеної в договорі про закупівлю",
+    "title_uk": "Пункт 3 частини 5 статті 41",
+    "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+    "scheme": "LAW922"
+   },
+   "taxRate": {
+    "description_en": "Changes in the price in the purchase contract due to changes in tax and duty rates and/or changes in the conditions for granting tax benefits - in proportion to the change in such rates and/or tax benefits",
+    "title_en": "Clause 6, Part 5, Article 41",
+    "description_uk": "Зміни ціни в договорі про закупівлю у зв’язку зі зміною ставок податків і зборів та/або зміною умов щодо надання пільг з оподаткування - пропорційно до зміни таких ставок та/або пільг з оподаткування",
+    "title_uk": "Пункт 6 частини 5 статті 41",
+    "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+    "scheme": "LAW922"
+   },
+   "thirdParty": {
+    "description_en": "Changes in the consumer price index established in accordance with the legislation by state statistics bodies, changes in foreign currency exchange rates, changes in stock market quotes or Platts, ARGUS indicators of regulated prices (tariffs) and standards applied in the procurement contract, if the procurement contract establishes the procedure for changing the price",
+    "title_en": "Clause 7, Part 5, Article 41",
+    "description_uk": "Зміни встановленого згідно із законодавством органами державної статистики індексу споживчих цін, зміни курсу іноземної валюти, зміни біржових котирувань або показників Platts, ARGUS регульованих цін (тарифів) і нормативів, що застосовуються в договорі про закупівлю, у разі встановлення в договорі про закупівлю порядку зміни ціни",
+    "title_uk": "Пункт 7 частини 5 статті 41",
+    "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+    "scheme": "LAW922"
+   },
+   "volumeCuts": {
+    "description_en": "Reduction of the procurement's volume, particularly taking into account the actual expenditures of the procuring entity",
+    "title_en": "Clause 1, Part 5, Article 41",
+    "description_uk": "Зменшення обсягів закупівлі, зокрема з урахуванням фактичного обсягу видатків замовника",
+    "title_uk": "Пункт 1 частини 5 статті 41",
+    "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+    "scheme": "LAW922"
+   }
+  },
+  "submissionMethod": "electronicAuction",
+  "enquiryPeriod": {
+   "startDate": "2026-12-20T10:59:09.756832+02:00",
+   "endDate": "2026-12-24T10:00:00+02:00",
+   "clarificationsUntil": "2026-12-26T00:00:00+02:00"
+  },
+  "tenderPeriod": {
+   "startDate": "2026-12-24T10:00:00+02:00",
+   "endDate": "2026-12-29T09:00:00+02:00"
+  },
+  "items": [
+   {
+    "id": "635880bb98d34f7c8582b9f2a7502894",
+    "description": "Автоклав «А40 електро»",
+    "unit": {
+     "name": "штука",
+     "code": "H87"
+    },
+    "quantity": 1,
+    "classification": {
+     "description": "Обладнання для закладів громадського харчування",
+     "scheme": "ДК021",
+     "id": "39310000-8"
+    },
+    "deliveryDate": {
+     "endDate": "2027-01-15T00:00:00+02:00"
+    },
+    "deliveryAddress": {
+     "locality": "м. Орілька",
+     "region": "Харківська область",
+     "countryName": "Україна"
+    },
+    "relatedLot": "c35fbac7ac9e4b9d82246d6454e0656c"
+   },
+   {
+    "id": "f8b1f48a3b684d4fa3b9ad55d003d703",
+    "description": "Блендер професійний Frosty FBA-1180B",
+    "unit": {
+     "name": "штука",
+     "code": "H87"
+    },
+    "quantity": 5,
+    "classification": {
+     "description": "Обладнання для закладів громадського харчування",
+     "scheme": "ДК021",
+     "id": "39310000-8"
+    },
+    "deliveryDate": {
+     "endDate": "2027-01-15T00:00:00+02:00"
+    },
+    "deliveryAddress": {
+     "locality": "м. Орілька",
+     "region": "Харківська область",
+     "countryName": "Україна"
+    },
+    "relatedLot": "f46190091da344be8609d92b59ce0f33"
+   },
+   {
+    "id": "d3778ed42d7b4a08868f9fac9e61f3c3",
+    "description": "М’ясорубка професійна Zuver Grinder LUX 850W Reverse",
+    "unit": {
+     "name": "штука",
+     "code": "H87"
+    },
+    "quantity": 2,
+    "classification": {
+     "description": "Обладнання для закладів громадського харчування",
+     "scheme": "ДК021",
+     "id": "39310000-8"
+    },
+    "deliveryDate": {
+     "endDate": "2027-01-15T00:00:00+02:00"
+    },
+    "deliveryAddress": {
+     "locality": "м. Орілька",
+     "region": "Харківська область",
+     "countryName": "Україна"
+    },
+    "relatedLot": "137401c6fe9b4f04952e2992d5714bbd"
+   },
+   {
+    "id": "db2650f9ff2c455fa0050c3cc6232e91",
+    "description": "Шафа холодильна Frosty SNACK400TN",
+    "unit": {
+     "name": "штука",
+     "code": "H87"
+    },
+    "quantity": 6,
+    "classification": {
+     "description": "Обладнання для закладів громадського харчування",
+     "scheme": "ДК021",
+     "id": "39310000-8"
+    },
+    "deliveryDate": {
+     "endDate": "2027-01-15T00:00:00+02:00"
+    },
+    "deliveryAddress": {
+     "locality": "м. Орілька",
+     "region": "Харківська область",
+     "countryName": "Україна"
+    },
+    "relatedLot": "414ab1be90cf48f496363b8b795a39e4"
+   },
+   {
+    "id": "8c94992f641842869d2c5e06a45d4dcb",
+    "description": "Слайсер професійний Zuver Smart 195 120W, 0-12mm",
+    "unit": {
+     "name": "штука",
+     "code": "H87"
+    },
+    "quantity": 1,
+    "classification": {
+     "description": "Обладнання для закладів громадського харчування",
+     "scheme": "ДК021",
+     "id": "39310000-8"
+    },
+    "deliveryDate": {
+     "endDate": "2027-01-15T00:00:00+02:00"
+    },
+    "deliveryAddress": {
+     "locality": "м. Орілька",
+     "region": "Харківська область",
+     "countryName": "Україна"
+    },
+    "relatedLot": "0e124ed05f9b430fa28435e2a755a5e4"
+   },
+   {
+    "id": "b01c562f6680407a8e6ba6f7652b059c",
+    "description": "Дегідратор 20 GGM Gastro DGHB20",
+    "unit": {
+     "name": "штука",
+     "code": "H87"
+    },
+    "quantity": 1,
+    "classification": {
+     "description": "Обладнання для закладів громадського харчування",
+     "scheme": "ДК021",
+     "id": "39310000-8"
+    },
+    "deliveryDate": {
+     "endDate": "2027-01-15T00:00:00+02:00"
+    },
+    "deliveryAddress": {
+     "locality": "м. Орілька",
+     "region": "Харківська область",
+     "countryName": "Україна"
+    },
+    "relatedLot": "11270e2f72cc45508e836fb8d1c03098"
+   },
+   {
+    "id": "3f7e0f60351049b6aba6a7ba0521ccbc",
+    "description": "Вакуумно-пакувальна машина безкамерна Zuver Orion ",
+    "unit": {
+     "name": "штука",
+     "code": "H87"
+    },
+    "quantity": 2,
+    "classification": {
+     "description": "Обладнання для закладів громадського харчування",
+     "scheme": "ДК021",
+     "id": "39310000-8"
+    },
+    "deliveryDate": {
+     "endDate": "2027-01-15T00:00:00+02:00"
+    },
+    "deliveryAddress": {
+     "locality": "м. Орілька",
+     "region": "Харківська область",
+     "countryName": "Україна"
+    },
+    "relatedLot": "6dcbc84b96fd432080dd01907bc89f30"
+   },
+   {
+    "id": "72d8dd78bdcb4d83b6186826724921dc",
+    "description": "Ларь морозильний ITALFROST CF 200S",
+    "unit": {
+     "name": "штука",
+     "code": "H87"
+    },
+    "quantity": 5,
+    "classification": {
+     "description": "Обладнання для закладів громадського харчування",
+     "scheme": "ДК021",
+     "id": "39310000-8"
+    },
+    "deliveryDate": {
+     "endDate": "2027-01-15T00:00:00+02:00"
+    },
+    "deliveryAddress": {
+     "locality": "м. Орілька",
+     "region": "Харківська область",
+     "countryName": "Україна"
+    },
+    "relatedLot": "038fe7fac3974303955e85ddb1ad5c94"
+   },
+   {
+    "id": "280c1add1f594471ad360818f6a80afb",
+    "description": "Піч пароконвекційна Unox XEFR04HSELDP",
+    "unit": {
+     "name": "штука",
+     "code": "H87"
+    },
+    "quantity": 2,
+    "classification": {
+     "description": "Обладнання для закладів громадського харчування",
+     "scheme": "ДК021",
+     "id": "39310000-8"
+    },
+    "deliveryDate": {
+     "endDate": "2027-01-15T00:00:00+02:00"
+    },
+    "deliveryAddress": {
+     "locality": "м. Орілька",
+     "region": "Харківська область",
+     "countryName": "Україна"
+    },
+    "relatedLot": "5caca8d23d7248979978b85522563f0d"
+   }
+  ],
+  "procurementMethodType": "belowThreshold",
+  "awardCriteria": "lowestCost",
+  "procuringEntity": {
+   "name": "Військова частина А7039",
+   "identifier": {
+    "scheme": "UA-EDR",
+    "id": "26624181",
+    "legalName": "Військова частина А7039"
+   },
+   "address": {
+    "streetAddress": "Сєвєродонецьк",
+    "locality": "Сєвєродонецьк",
+    "region": "Луганська область",
+    "postalCode": "93408",
+    "countryName": "Україна"
+   },
+   "kind": "defense"
+  },
+  "value": {
+   "currency": "UAH",
+   "valueAddedTaxIncluded": true,
+   "amount": 711239
+  },
+  "lots": [
+   {
+    "title": "Автоклав «А40 електро»",
+    "description": "",
+    "status": "active",
+    "id": "c35fbac7ac9e4b9d82246d6454e0656c",
+    "date": "2026-12-20T10:59:09.756832+02:00",
+    "value": {
+     "currency": "UAH",
+     "valueAddedTaxIncluded": true,
+     "amount": 13125
+    },
+    "minimalStep": {
+     "currency": "UAH",
+     "valueAddedTaxIncluded": true,
+     "amount": 65.63
+    },
+    "guarantee": {
+     "amount": 0,
+     "currency": "UAH"
+    },
+    "auctionPeriod": {
+     "startDate": "2026-12-30T12:18:53.859000+02:00",
+     "shouldStartAfter": "2026-12-30T00:00:00+02:00"
+    }
+   },
+   {
+    "title": "Блендер професійний Frosty FBA-1180B",
+    "description": "",
+    "status": "active",
+    "id": "f46190091da344be8609d92b59ce0f33",
+    "date": "2026-12-20T10:59:09.756832+02:00",
+    "value": {
+     "currency": "UAH",
+     "valueAddedTaxIncluded": true,
+     "amount": 48020
+    },
+    "minimalStep": {
+     "currency": "UAH",
+     "valueAddedTaxIncluded": true,
+     "amount": 240.1
+    },
+    "guarantee": {
+     "amount": 0,
+     "currency": "UAH"
+    },
+    "auctionPeriod": {
+     "startDate": "2026-12-30T12:44:42.095000+02:00",
+     "shouldStartAfter": "2026-12-30T00:00:00+02:00"
+    }
+   },
+   {
+    "title": "М’ясорубка професійна Zuver Grinder LUX 850W Reverse",
+    "description": "",
+    "status": "active",
+    "id": "137401c6fe9b4f04952e2992d5714bbd",
+    "date": "2026-12-20T10:59:09.756832+02:00",
+    "value": {
+     "currency": "UAH",
+     "valueAddedTaxIncluded": true,
+     "amount": 33000
+    },
+    "minimalStep": {
+     "currency": "UAH",
+     "valueAddedTaxIncluded": true,
+     "amount": 165
+    },
+    "guarantee": {
+     "amount": 0,
+     "currency": "UAH"
+    },
+    "auctionPeriod": {
+     "startDate": "2026-12-30T15:14:09.896000+02:00",
+     "shouldStartAfter": "2026-12-30T00:00:00+02:00"
+    }
+   },
+   {
+    "title": "Шафа холодильна Frosty SNACK400TN",
+    "description": "",
+    "status": "active",
+    "id": "414ab1be90cf48f496363b8b795a39e4",
+    "date": "2026-12-20T10:59:09.756832+02:00",
+    "value": {
+     "currency": "UAH",
+     "valueAddedTaxIncluded": true,
+     "amount": 300523.5
+    },
+    "minimalStep": {
+     "currency": "UAH",
+     "valueAddedTaxIncluded": true,
+     "amount": 1502.62
+    },
+    "guarantee": {
+     "amount": 0,
+     "currency": "UAH"
+    },
+    "auctionPeriod": {
+     "startDate": "2026-12-30T13:02:58.163000+02:00",
+     "shouldStartAfter": "2026-12-30T00:00:00+02:00"
+    }
+   },
+   {
+    "title": "Слайсер професійний Zuver Smart 195 120W, 0-12mm",
+    "description": "",
+    "status": "active",
+    "id": "0e124ed05f9b430fa28435e2a755a5e4",
+    "date": "2026-12-20T10:59:09.756832+02:00",
+    "value": {
+     "currency": "UAH",
+     "valueAddedTaxIncluded": true,
+     "amount": 14375
+    },
+    "minimalStep": {
+     "currency": "UAH",
+     "valueAddedTaxIncluded": true,
+     "amount": 71.88
+    },
+    "guarantee": {
+     "amount": 0,
+     "currency": "UAH"
+    },
+    "auctionPeriod": {
+     "startDate": "2026-12-30T12:06:12.298000+02:00",
+     "shouldStartAfter": "2026-12-30T00:00:00+02:00"
+    }
+   },
+   {
+    "title": "Дегідратор 20 GGM Gastro DGHB20",
+    "description": "",
+    "status": "active",
+    "id": "11270e2f72cc45508e836fb8d1c03098",
+    "date": "2026-12-20T10:59:09.756832+02:00",
+    "value": {
+     "currency": "UAH",
+     "valueAddedTaxIncluded": true,
+     "amount": 23976
+    },
+    "minimalStep": {
+     "currency": "UAH",
+     "valueAddedTaxIncluded": true,
+     "amount": 119.88
+    },
+    "guarantee": {
+     "amount": 0,
+     "currency": "UAH"
+    },
+    "auctionPeriod": {
+     "startDate": "2026-12-30T11:23:01.208000+02:00",
+     "shouldStartAfter": "2026-12-30T00:00:00+02:00"
+    }
+   },
+   {
+    "title": "Вакуумно-пакувальна машина безкамерна Zuver Orion ",
+    "description": "",
+    "status": "active",
+    "id": "6dcbc84b96fd432080dd01907bc89f30",
+    "date": "2026-12-20T10:59:09.756832+02:00",
+    "value": {
+     "currency": "UAH",
+     "valueAddedTaxIncluded": true,
+     "amount": 16000
+    },
+    "minimalStep": {
+     "currency": "UAH",
+     "valueAddedTaxIncluded": true,
+     "amount": 80
+    },
+    "guarantee": {
+     "amount": 0,
+     "currency": "UAH"
+    },
+    "auctionPeriod": {
+     "startDate": "2026-12-30T12:57:13.206000+02:00",
+     "shouldStartAfter": "2026-12-30T00:00:00+02:00"
+    }
+   },
+   {
+    "title": "Ларь морозильний ITALFROST CF 200S",
+    "description": "",
+    "status": "active",
+    "id": "038fe7fac3974303955e85ddb1ad5c94",
+    "date": "2026-12-20T10:59:09.756832+02:00",
+    "value": {
+     "currency": "UAH",
+     "valueAddedTaxIncluded": true,
+     "amount": 100175
+    },
+    "minimalStep": {
+     "currency": "UAH",
+     "valueAddedTaxIncluded": true,
+     "amount": 500.88
+    },
+    "guarantee": {
+     "amount": 0,
+     "currency": "UAH"
+    },
+    "auctionPeriod": {
+     "startDate": "2026-12-30T11:23:11.579000+02:00",
+     "shouldStartAfter": "2026-12-30T00:00:00+02:00"
+    }
+   },
+   {
+    "title": "Піч пароконвекційна Unox XEFR04HSELDP",
+    "description": "",
+    "status": "active",
+    "id": "5caca8d23d7248979978b85522563f0d",
+    "date": "2026-12-20T10:59:09.756832+02:00",
+    "value": {
+     "currency": "UAH",
+     "valueAddedTaxIncluded": true,
+     "amount": 162044.5
+    },
+    "minimalStep": {
+     "currency": "UAH",
+     "valueAddedTaxIncluded": true,
+     "amount": 810.22
+    },
+    "guarantee": {
+     "amount": 0,
+     "currency": "UAH"
+    },
+    "auctionPeriod": {
+     "startDate": "2026-12-30T15:34:16.832000+02:00",
+     "shouldStartAfter": "2026-12-30T00:00:00+02:00"
+    }
+   }
+  ],
+  "noticePublicationDate": "2026-12-20T11:00:45.887653+02:00",
+  "id": "241d083c5d0943979f0da048c98546f0"
+ }
+}

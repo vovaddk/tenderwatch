@@ -1,0 +1,134 @@
+{
+ "data": [
+  {
+   "dateModified": "2026-12-24T12:00:01.302884+02:00",
+   "status": "complete",
+   "procurementMethodType": "priceQuotation",
+   "id": "4f84c794a54840d89b2539b20f5d598c"
+  },
+  {
+   "dateModified": "2026-12-24T12:00:02.173915+02:00",
+   "status": "complete",
+   "procurementMethodType": "aboveThreshold",
+   "id": "a2b418b72b7c45f4b1833ba0b9b4da1b"
+  },
+  {
+   "dateModified": "2026-12-24T12:00:02.084243+02:00",
+   "status": "unsuccessful",
+   "procurementMethodType": "aboveThreshold",
+   "id": "530ab3f4c3e648668b0125ed1cd5e569"
+  },
+  {
+   "status": "complete",
+   "dateModified": "2026-12-24T12:00:02.329575+02:00",
+   "procurementMethodType": "reporting",
+   "id": "3e4f43dda3584b619aa0b606cf03a2b5"
+  },
+  {
+   "dateModified": "2026-12-24T12:00:02.557041+02:00",
+   "status": "active.awarded",
+   "procurementMethodType": "priceQuotation",
+   "id": "3f2e7b15377c4c6caf1a15e0ad8b3bb1"
+  },
+  {
+   "dateModified": "2026-12-24T12:00:02.793034+02:00",
+   "status": "unsuccessful",
+   "procurementMethodType": "priceQuotation",
+   "id": "04cb1070dfe9430085286558d1e5a727"
+  },
+  {
+   "dateModified": "2026-12-24T12:00:03.121051+02:00",
+   "status": "active.qualification",
+   "procurementMethodType": "priceQuotation",
+   "id": "23f7d8f831c24262bf1427dc912554ae"
+  },
+  {
+   "dateModified": "2026-12-24T12:00:03.202881+02:00",
+   "status": "unsuccessful",
+   "procurementMethodType": "aboveThreshold",
+   "id": "14a2fa41ca644fdc8f310aadda776f58"
+  },
+  {
+   "status": "active.tendering",
+   "dateModified": "2026-12-24T12:00:02.833715+02:00",
+   "procurementMethodType": "priceQuotation",
+   "id": "16e23af4b96c4666a53af337b6cb8cbc"
+  },
+  {
+   "dateModified": "2026-12-24T12:00:03.433658+02:00",
+   "status": "active.qualification",
+   "procurementMethodType": "priceQuotation",
+   "id": "7f6f5cd7447846f182af9a70fab9ce73"
+  },
+  {
+   "dateModified": "2026-12-24T12:00:03.597288+02:00",
+   "status": "unsuccessful",
+   "procurementMethodType": "aboveThreshold",
+   "id": "d3832fbcdeab4bd89ee44956964677ec"
+  },
+  {
+   "dateModified": "2026-12-24T12:00:03.959587+02:00",
+   "status": "unsuccessful",
+   "procurementMethodType": "priceQuotation",
+   "id": "b7da0ddd4f6c47ceab4e1a77d5d4a59b"
+  },
+  {
+   "dateModified": "2026-12-24T12:00:03.903204+02:00",
+   "status": "unsuccessful",
+   "procurementMethodType": "aboveThreshold",
+   "id": "8d712b05ce7e476aba6ff4814d835e77"
+  },
+  {
+   "dateModified": "2026-12-24T12:00:04.277253+02:00",
+   "status": "unsuccessful",
+   "procurementMethodType": "priceQuotation",
+   "id": "26c499e0d6ab496db72aa2c2c78347d4"
+  },
+  {
+   "dateModified": "2026-12-24T12:00:04.961148+02:00",
+   "status": "unsuccessful",
+   "procurementMethodType": "priceQuotation",
+   "id": "ff523eb55e5b42edbdc085e6a154506d"
+  },
+  {
+   "status": "complete",
+   "dateModified": "2026-12-24T12:00:05.642067+02:00",
+   "procurementMethodType": "reporting",
+   "id": "2dd762ab4f4a45b1a7b67efeff05da75"
+  },
+  {
+   "dateModified": "2026-12-24T12:00:05.965946+02:00",
+   "status": "unsuccessful",
+   "procurementMethodType": "priceQuotation",
+   "id": "8bfb1cec5a9b44b892174ba2e0cf6135"
+  },
+  {
+   "dateModified": "2026-12-24T12:00:06.177550+02:00",
+   "status": "unsuccessful",
+   "procurementMethodType": "aboveThreshold",
+   "id": "8a5a6a14e9f040a0b9e0884b336103ab"
+  },
+  {
+   "dateModified": "2026-12-24T12:00:06.404133+02:00",
+   "status": "unsuccessful",
+   "procurementMethodType": "aboveThreshold",
+   "id": "8193d2a0791048f0b444f525a5e7aa8a"
+  },
+  {
+   "dateModified": "2026-12-24T12:00:06.500702+02:00",
+   "status": "unsuccessful",
+   "procurementMethodType": "priceQuotation",
+   "id": "67956718d2784d43af96a1dbe1d3207c"
+  }
+ ],
+ "next_page": {
+  "offset": "1798106406.543.1.6a57aa0776ca54688b86fd4c2f04b3aa",
+  "path": "/api/2.5/tenders?limit=20&opt_fields=procurementMethodType%2Cstatus&offset=1798106406.543.1.6a57aa0776ca54688b86fd4c2f04b3aa",
+  "uri": "https://public-api.prozorro.gov.ua/api/2.5/tenders?limit=20&opt_fields=procurementMethodType%2Cstatus&offset=1798106406.543.1.6a57aa0776ca54688b86fd4c2f04b3aa"
+ },
+ "prev_page": {
+  "offset": "1798106401.368.1.bc6565acb539d82b97b7de325f0623c0",
+  "path": "/api/2.5/tenders?limit=20&opt_fields=procurementMethodType%2Cstatus&descending=1&offset=1798106401.368.1.bc6565acb539d82b97b7de325f0623c0",
+  "uri": "https://public-api.prozorro.gov.ua/api/2.5/tenders?limit=20&opt_fields=procurementMethodType%2Cstatus&descending=1&offset=1798106401.368.1.bc6565acb539d82b97b7de325f0623c0"
+ }
+}

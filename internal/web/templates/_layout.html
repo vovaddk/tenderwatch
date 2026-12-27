@@ -1,0 +1,44 @@
+{{define "layout"}}<!doctype html>
+<html lang="{{.Lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>{{line 80 .Title}} · tenderwatch</title>
+<link rel="icon" href="{{asset "icon.svg"}}" type="image/svg+xml">
+<link rel="preload" href="{{asset "sofia-sans-cyrillic-wght-normal.woff2"}}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{asset "app.css"}}">
+</head>
+<body>
+<a class="skip" href="#main">{{t "nav.skip"}}</a>
+{{if .User.ID}}<header class="top">
+  <a class="mark" href="/">tenderwatch</a>
+  <nav aria-label="{{t "nav.main"}}">
+    <ul>
+      {{$nav := .Nav}}
+      <li><a href="/"{{if eq $nav "board"}} aria-current="page"{{end}}>{{t "nav.board"}}</a></li>
+      <li><a href="/calendar"{{if eq $nav "calendar"}} aria-current="page"{{end}}>{{t "nav.calendar"}}</a></li>
+      <li><a href="/rules"{{if eq $nav "rules"}} aria-current="page"{{end}}>{{t "nav.rules"}}</a></li>
+      <li><a href="/channels"{{if eq $nav "channels"}} aria-current="page"{{end}}>{{t "nav.channels"}}</a></li>
+      <li><a href="/status"{{if eq $nav "status"}} aria-current="page"{{end}}>{{t "nav.status"}}</a></li>
+    </ul>
+  </nav>
+  <div class="me">
+    <a href="/settings"{{if eq $nav "settings"}} aria-current="page"{{end}}>{{line 40 .User.Name}}</a>
+    <form method="post" action="/logout"><button class="plain">{{t "nav.logout"}}</button></form>
+  </div>
+</header>{{end}}
+<main id="main" tabindex="-1">
+{{if .OK}}<p class="flash" role="status">{{.OK}}</p>{{end}}
+{{if .Error}}<p class="flash flash-bad" role="alert">{{.Error}}</p>{{end}}
+{{template "main" .}}
+</main>
+<footer class="foot"><p>{{t "foot.unofficial"}}</p></footer>
+</body>
+</html>{{end}}
+
+{{define "err"}}{{if eq .form.ErrField .name}}<p class="err" id="{{.name}}-err">{{.form.ErrText}}</p>{{end}}{{end}}
+
+{{define "found"}}{{range $i, $r := .}}{{if lt $i 4}}{{if $i}}, {{end}}{{if eq .Kind "code"}}{{t "why.code"}} <mark>{{.Found}}</mark>{{else if eq .Kind "buyer"}}{{t "why.buyer"}} <mark>{{line 60 .Found}}</mark>{{else}}<mark>{{line 60 .Found}}</mark>{{end}}{{end}}{{end}}{{if gt (len .) 4}} …{{end}}{{end}}
+
+{{define "notes"}}{{range .}} <span class="tag tag-warm">{{t (printf "note.%s" .)}}</span>{{end}}{{end}}

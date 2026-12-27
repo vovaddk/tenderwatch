@@ -1,0 +1,93 @@
+{{define "main"}}{{$b := .Body}}{{$t := $b.T}}{{$r := $b.Row}}
+<article class="tender">
+<header class="tender-head">
+  <p class="crumb"><a href="/">{{t "nav.board"}}</a> / <span>{{t (printf "state.%s" $r.Entry.State)}}</span></p>
+  <h1>{{line 600 $t.Title}}</h1>
+</header>
+<div class="cols">
+<div class="col-main">
+  <section class="deadline deadline-{{if $r.Open}}{{urgent $t.TenderEnd}}{{else}}past{{end}}" aria-labelledby="dl">
+    <h2 id="dl">{{t "tender.deadline"}}</h2>
+    <p class="big">{{whenp $t.TenderEnd}}</p>
+    <p>{{if $r.Open}}{{if $t.TenderEnd}}{{t "tender.left" (left $t.TenderEnd)}}{{else}}{{t "board.no_date"}}{{end}}{{else}}{{t "board.closed"}} · {{status $t.Status}}{{end}}</p>
+  </section>
+  <dl class="facts">
+    <div><dt>{{t "tg.value"}}</dt><dd class="sum">{{money $t.Value}}{{if $t.Value}} <small>{{if $t.Value.VAT}}{{t "tender.vat"}}{{else}}{{t "tender.no_vat"}}{{end}}</small>{{end}}</dd></div>
+    <div><dt>{{t "tg.buyer"}}</dt><dd>{{line 300 $t.Buyer.Name}} <small>{{t "tender.code"}} {{line 20 $t.Buyer.Code}}</small></dd></div>
+    <div><dt>{{t "tender.status"}}</dt><dd>{{status $t.Status}}</dd></div>
+    <div><dt>{{t "rule.methods"}}</dt><dd>{{method $t.Method}}</dd></div>
+    <div><dt>{{t "tender.where"}}</dt><dd>{{range $i, $x := regions $t}}{{if $i}}, {{end}}{{region $x}}{{else}}—{{end}}</dd></div>
+    {{if $t.EnquiryEnd}}<div><dt>{{t "tender.enquiry"}}</dt><dd>{{whenp $t.EnquiryEnd}}</dd></div>{{end}}
+    {{if $t.AuctionStart}}<div><dt>{{t "ics.auction"}}</dt><dd>{{whenp $t.AuctionStart}}</dd></div>{{end}}
+    <div><dt>{{t "tender.number"}}</dt><dd>{{with tenderurl $t.Number}}<a href="{{.}}" rel="noopener noreferrer external">{{$t.Number}}</a> <small>{{t "tender.on_prozorro"}}</small>{{else}}{{line 60 $t.Number}}{{end}}</dd></div>
+  </dl>
+
+  <section aria-labelledby="why">
+    <h2 id="why">{{t "tg.why"}}</h2>
+    {{range $r.Why}}
+    <div class="because{{if not .Current}} why-old{{end}}">
+      <h3>{{if .RuleID}}<a href="/rules/{{.RuleID}}">{{line 100 .Rule}}</a>{{else}}{{line 100 .Rule}}{{end}}{{if not .Current}} <span class="tag tag-warm">{{t "why.old"}}</span>{{end}}{{template "notes" .Result.Notes}}</h3>
+      <ul class="snips">{{range .Result.Reasons}}
+        <li>{{if eq .Kind "code"}}{{t "why.code"}} <mark>{{.Found}}</mark> <small>{{t "why.by" .Term}}</small>
+        {{else if eq .Kind "buyer"}}{{t "why.buyer"}} <mark>{{line 120 .Found}}</mark>
+        {{else}}<q>{{range pieces .}}{{if .Hit}}<mark>{{text .Text}}</mark>{{else}}{{text .Text}}{{end}}{{end}}</q> <small>{{t (printf "why.in.%s" .Field)}} · {{t "why.by" .Term}}</small>{{end}}</li>{{end}}
+      </ul>
+    </div>
+    {{else}}<p>{{t "why.none"}}</p>{{end}}
+  </section>
+
+  <section aria-labelledby="history" id="history-block">
+    <h2 id="history">{{t "tender.history"}}</h2>
+    <p class="meta">{{t "tender.seen" (when $b.FirstSeen)}}</p>
+    {{if $b.Versions}}<ol class="history">{{range $b.Versions}}
+      <li><time datetime="{{iso .Modified}}">{{when .Modified}}</time>
+        {{if .Important}}<ul class="important">{{range .Important}}<li class="chg-{{.Kind}}">{{change .}}</li>{{end}}</ul>{{end}}
+        {{if .Minor}}<details{{if not .Important}} class="only"{{end}}><summary>{{n "tender.minor" (len .Minor)}}</summary><ul>{{range .Minor}}<li>{{change .}}</li>{{end}}</ul></details>{{end}}
+      </li>{{end}}</ol>{{if $b.Older}}<p class="meta">{{t "tender.older"}}</p>{{end}}
+    {{else}}<p>{{t "tender.no_changes"}}</p>{{end}}
+  </section>
+
+  {{if $t.Items}}<section aria-labelledby="items"><h2 id="items">{{t "tender.items"}}</h2>
+    <div class="scroll" tabindex="0" role="group" aria-labelledby="items"><table><thead><tr><th scope="col">{{t "tender.item"}}</th><th scope="col">{{t "why.code"}}</th><th scope="col" class="num">{{t "tender.amount"}}</th></tr></thead>
+    <tbody>{{range $i, $x := $t.Items}}{{if lt $i 100}}<tr><td>{{line 400 .Description}}</td><td><span class="code">{{line 12 .CPV}}</span> <small>{{line 120 .CPVName}}</small></td><td class="num">{{line 20 .Quantity}} {{line 30 .Unit}}</td></tr>{{end}}{{end}}</tbody></table></div>
+    {{if gt (len $t.Items) 100}}<p class="meta">{{t "tender.more_items" (sub (len $t.Items) 100)}}</p>{{end}}
+  </section>{{end}}
+
+  {{if gt (len $t.Lots) 1}}<section aria-labelledby="lots"><h2 id="lots">{{t "tender.lots"}}</h2><ul class="plainlist">{{range $t.Lots}}<li>{{line 300 .Title}} <b>{{money .Value}}</b>{{if eq .Status "cancelled"}} <span class="tag tag-hot">{{t "status.cancelled"}}</span>{{end}}</li>{{end}}</ul></section>{{end}}
+
+  {{if or $b.Docs $b.Signs}}<section aria-labelledby="docs"><h2 id="docs">{{t "tender.docs"}}</h2>
+    <ul class="docs">{{range $b.Docs}}<li>{{$d := .}}{{with docurl .URL}}<a href="{{.}}" rel="noopener noreferrer external">{{line 200 $d.Title}}</a>{{else}}{{line 200 $d.Title}} <small>{{t "tender.bad_link"}}</small>{{end}} <small><time datetime="{{iso .Modified}}">{{when .Modified}}</time></small></li>{{end}}</ul>
+    {{if $b.Signs}}<p class="meta">{{n "tender.signs" $b.Signs}}</p>{{end}}
+  </section>{{end}}
+
+  {{if $t.Description}}<section aria-labelledby="desc"><h2 id="desc">{{t "tender.description"}}</h2><div class="prose">{{text $t.Description}}</div></section>{{end}}
+</div>
+
+<aside class="col-side">
+  <section class="panel" aria-labelledby="decision">
+    <h2 id="decision">{{t "tender.decision"}}</h2>
+    <form method="post" action="/tenders/{{$t.ID}}/decide" class="stack">
+      <input type="hidden" name="version" value="{{$r.Entry.Version}}">
+      <div class="field"><label for="who">{{t "tender.assignee"}}</label>
+      <select id="who" name="who"><option value="0">{{t "board.nobody"}}</option>{{range $b.People}}<option value="{{.ID}}"{{if or (eq .ID $r.Entry.Assignee) (and (ne $r.Entry.State "taken") (eq .ID $b.Me))}} selected{{end}}>{{line 60 .Name}}</option>{{end}}</select></div>
+      <div class="buttons">
+      {{if eq $r.Entry.State "taken"}}<button class="main" name="state" value="taken">{{t "do.assign"}}</button>
+      {{else}}<button class="main" name="state" value="taken">{{t "do.taken"}}</button>{{end}}
+      {{if ne $r.Entry.State "dismissed"}}<button name="state" value="dismissed">{{t "do.dismissed"}}</button>{{end}}
+      {{if ne $r.Entry.State "new"}}<button name="state" value="new">{{t "do.new"}}</button>{{end}}
+      </div>
+    </form>
+  </section>
+  <section class="panel" aria-labelledby="log">
+    <h2 id="log">{{t "tender.log"}}</h2>
+    <form method="post" action="/tenders/{{$t.ID}}/note" class="stack">
+      <div class="field"><label for="text">{{t "tender.note"}}</label><textarea id="text" name="text" rows="3" required maxlength="{{$b.MaxNote}}">{{$b.Note}}</textarea></div>
+      <button>{{t "tender.add_note"}}</button>
+    </form>
+    {{if $b.Log}}<ol class="log">{{range $b.Log}}<li><p class="meta"><b>{{line 60 .Who}}</b> · <time datetime="{{iso .At}}">{{when .At}}</time></p>{{if eq .Action "note"}}<p class="note">{{text .Detail}}</p>{{else}}<p>{{t (printf "log.%s" .Action)}}{{if .Detail}}: {{line 100 .Detail}}{{end}}</p>{{end}}</li>{{end}}</ol>
+    {{else}}<p class="meta">{{t "tender.log_empty"}}</p>{{end}}
+  </section>
+</aside>
+</div>
+</article>
+{{end}}

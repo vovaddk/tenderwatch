@@ -1,0 +1,10 @@
+{{define "main"}}
+<div class="head"><h1>{{t "nav.rules"}}</h1><a class="button main" href="/rules/new">{{t "rules.new"}}</a></div>
+{{if .Body}}<ul class="cards">{{range .Body}}
+<li class="card{{if not .Active}} card-off{{end}}">
+  <h2><a href="/rules/{{.ID}}">{{line 100 .Name}}</a>{{if not .Active}} <span class="tag">{{t "rules.off"}}</span>{{end}}</h2>
+  <p class="terms">{{range $i, $w := .Spec.Words}}{{if lt $i 12}}<span class="term">{{line 60 $w}}</span> {{end}}{{end}}{{range $i, $c := .Spec.Codes}}{{if lt $i 8}}<span class="term code">{{$c}}</span> {{end}}{{end}}{{range $i, $w := .Spec.Minus}}{{if lt $i 8}}<span class="term minus">{{line 60 $w}}</span> {{end}}{{end}}</p>
+  <p class="meta"><a href="/?rule={{.ID}}">{{t "rules.new_count" .New}}</a> · {{t "rules.found_count" .Found}} · {{if .Channels}}{{t "nav.channels"}}: {{range $i, $c := .Channels}}{{if $i}}, {{end}}{{line 60 $c}}{{end}}{{else}}{{t "rules.no_channels"}}{{end}}</p>
+</li>{{end}}</ul>
+{{else}}<div class="empty"><h2>{{t "rules.empty"}}</h2><p>{{t "rules.empty_hint"}}</p></div>{{end}}
+{{end}}

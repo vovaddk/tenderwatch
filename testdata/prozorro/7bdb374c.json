@@ -1,0 +1,469 @@
+{
+ "data": {
+  "description": "",
+  "date": "2026-12-24T10:00:09.296369+02:00",
+  "dateModified": "2026-12-24T10:00:09.296369+02:00",
+  "dateCreated": "2026-12-20T11:14:08.855695+02:00",
+  "tenderID": "UA-2026-12-20-000374-a",
+  "documents": [
+   {
+    "confidentiality": "public",
+    "documentType": "biddingDocuments",
+    "description": "SHA1:5d81a8c3cbb6590a74acd4bd4628589071c2daf7;SHA2-384:8b3cdc10fff21abb963dfcfbfe4b610159845385faae3bcece1c7459e4b4004250dcd8527b5565b286c92ab6a827ffe8;Antivirus: ESET Antivirus",
+    "relatedItem": "7bdb374cd3e04fc9a162f1cca0632985",
+    "id": "76c142bc2f68433d9f3a6baa1b334535",
+    "datePublished": "2026-12-20T11:14:12.597982+02:00",
+    "hash": "md5:4d9b30a4c1abbda4d627b0de95bd3bcf",
+    "title": "Оголошення.docx",
+    "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "url": "https://public-docs.prozorro.gov.ua/get/e4bab8b02d9d44d1a934943eb2a7cb59?Signature=VLTzeZfHQ7mWxb1%2By7CuBvjAfP6etTgGTQ8zYWCib2Nh0DN8yTgMMiIQ9dIWryf9Vwjskwav6AaHfg5wKD2cDw%3D%3D&KeyID=52462340",
+    "documentOf": "tender",
+    "dateModified": "2026-12-20T11:14:12.597982+02:00",
+    "language": "uk"
+   },
+   {
+    "confidentiality": "public",
+    "documentType": "technicalSpecifications",
+    "description": "SHA1:e2068b33e110191487b5223801cfddf7a68be2d9;SHA2-384:058bf67515386ba7ea61154393d2f7ffe167a5b4d90082a875d810f7be7d772f4cf7924ec61714624b0f61331e671550;Antivirus: ESET Antivirus",
+    "relatedItem": "7bdb374cd3e04fc9a162f1cca0632985",
+    "id": "3336cbf2624f48fbbff11e0a64415b7e",
+    "datePublished": "2026-12-20T11:14:12.597982+02:00",
+    "hash": "md5:a4295b56f9bc5a0b9956ae2a379fc603",
+    "title": "Додаток _1_Технiчнi_та_якiснi_характеристики.docx",
+    "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "url": "https://public-docs.prozorro.gov.ua/get/7e26a3090349481d97c0e04e161e5aad?Signature=yurzklVkhK2vBSq%2F%2F1YZsV3p2jiqHPz6AoxodL%2Fnt5Oo%2BkWxCb6CrXuHZrTlIfzhks3solNXIIOY2bIWnsF3CA%3D%3D&KeyID=52462340",
+    "documentOf": "tender",
+    "dateModified": "2026-12-20T11:14:12.597982+02:00",
+    "language": "uk"
+   },
+   {
+    "confidentiality": "public",
+    "documentType": "contractProforma",
+    "description": "SHA1:12920bf63f9832bd8a85601995f558ec66ad1f6c;SHA2-384:002b4bbef1bec11238442493180aac9b5797a8a5c73b223df7591f2c85963f01dec184bf2c8ac8da9ba07278d53ef019;Antivirus: ESET Antivirus",
+    "relatedItem": "7bdb374cd3e04fc9a162f1cca0632985",
+    "id": "573f790bb3584b29acdaea15588b1a44",
+    "datePublished": "2026-12-20T11:14:12.597982+02:00",
+    "hash": "md5:f44dd1bfe2e2b7eeea4d389a258b5a8d",
+    "title": "Додаток _2_Проект Договору.doc",
+    "format": "application/msword",
+    "url": "https://public-docs.prozorro.gov.ua/get/55e8b619ad414bc284d7ceba04182c74?Signature=A4KhtFXJW2hvGv6K5co0I%2FC7%2FXMBZFZNY%2FCEAf%2BtdtHr9EmpEQa2Q8df6D29j373nlmkwPclZNjaQIANlu9tDA%3D%3D&KeyID=52462340",
+    "documentOf": "tender",
+    "dateModified": "2026-12-20T11:14:12.597982+02:00",
+    "language": "uk"
+   },
+   {
+    "confidentiality": "public",
+    "documentType": "biddingDocuments",
+    "description": "SHA1:c744b652b36996869f7b9e43e47f06821e042d4a;SHA2-384:1716e197721827fb3e13a445895cf76fe3c5581a7a2c3508ea60983f619c82f16ba2518e083e3239e44180b511145787;Antivirus: ESET Antivirus",
+    "relatedItem": "7bdb374cd3e04fc9a162f1cca0632985",
+    "id": "cb4f758e16c7475dadd87c2768f3dffb",
+    "datePublished": "2026-12-20T11:14:12.597982+02:00",
+    "hash": "md5:ed630bfbaefc94ba050d98674f959c74",
+    "title": "Додаток _3_ Форма пропозиції.docx",
+    "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "url": "https://public-docs.prozorro.gov.ua/get/25fd3e843c8646f495432b93754a2388?Signature=2gxjNEYuEsbzxIpN%2F5oN%2BdtyKFAFpI7QprXSKv3FcH4l9LLXQ3npXOiIJpoxipH6CJYbgdoHEO16ZNfUGWD7Dw%3D%3D&KeyID=52462340",
+    "documentOf": "tender",
+    "dateModified": "2026-12-20T11:14:12.597982+02:00",
+    "language": "uk"
+   },
+   {
+    "confidentiality": "public",
+    "documentType": "eligibilityCriteria",
+    "description": "SHA1:789ed42b9ba8de9f43bf1bb48f6b0c716d85dd19;SHA2-384:2914efa70b39b9b390754ee6e8e608eea0073238678593907cb2bd71c650f441581fc6f2007d054b2a6847ab984d95f0;Antivirus: ESET Antivirus",
+    "relatedItem": "7bdb374cd3e04fc9a162f1cca0632985",
+    "id": "775d4dd453d144c8afa019437d1b4c9f",
+    "datePublished": "2026-12-20T11:14:12.597982+02:00",
+    "hash": "md5:8c5a457197ccda2d33ac31f4509813ff",
+    "title": "Додаток_4_Відсутність підстав.docx",
+    "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "url": "https://public-docs.prozorro.gov.ua/get/82cfb8833e5343409fb896a779f26d8a?Signature=7HAllu%2BtjqFmM3WEX8HZ5OVJLlIZ0udeUAl%2BYNymZE01nVGkKf38YmI9w9z27PKmy%2Fp2aiw4tGHWLXRdueo2AA%3D%3D&KeyID=52462340",
+    "documentOf": "tender",
+    "dateModified": "2026-12-20T11:14:12.597982+02:00",
+    "language": "uk"
+   },
+   {
+    "confidentiality": "public",
+    "documentType": "technicalSpecifications",
+    "description": "SHA1:96d013bfbecaa6182710ff8f1ef0536c675f04ac;SHA2-384:50e4ecefbae129772d8748c51f6c7964f07371b809e385f015317bc400a1813fe1e12e2f40a0f81452f91c6a65e6f056;Antivirus: ESET Antivirus",
+    "relatedItem": "397b547dd8004c7594dbd98b63f77e2d",
+    "id": "e5d07ac48dc1401fbb0a75eb33245317",
+    "datePublished": "2026-12-20T11:14:12.597982+02:00",
+    "hash": "md5:b753275c290e0fd79fa44f80c7fa845a",
+    "title": "Додаток _1_Технiчнi_та_якiснi_характеристики (духова шафа).docx",
+    "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "url": "https://public-docs.prozorro.gov.ua/get/3dd5a8ea6d14498f87f47968b7667453?Signature=icqHCMUDrlORlV%2B7vy0m6Auw1aD8XEi%2B0TZmrpC5X0nkOWG%2BfPQW1c1Uwd0Gc26gWvLb7SJWlfuOukyk6he%2BCw%3D%3D&KeyID=52462340",
+    "documentOf": "lot",
+    "dateModified": "2026-12-20T11:14:12.597982+02:00",
+    "language": "uk"
+   },
+   {
+    "confidentiality": "public",
+    "documentType": "technicalSpecifications",
+    "description": "SHA1:21f76671f11f8d0b4d59626e458624f952400984;SHA2-384:76905cf23a7b520f9c549554fc2a06fa33b25bf91216130fe85fe93857f89a4bb4ffbcfe87a1c75b00235e77b8260fce;Antivirus: ESET Antivirus",
+    "relatedItem": "9bff0d6e5cde4912aabbe79c617ebb2c",
+    "id": "e03a7e1b5191442e8e18e1f32b8d7550",
+    "datePublished": "2026-12-20T11:14:12.597982+02:00",
+    "hash": "md5:863fe922abb66f85a1aef140134ed0b4",
+    "title": "Додаток _1_Технiчнi_та_якiснi_характеристики (міксер).docx",
+    "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "url": "https://public-docs.prozorro.gov.ua/get/9d2cd935eccd4975958e1dafa6891d25?Signature=NEpRFw0s3H4jD7HqSXDO9J9tjBXAZBs8vsUAQYyojmZ49hy3u4Yb%2FwULN9ynudI3BnTHOO%2Bv2w0YHmwWkNwFCw%3D%3D&KeyID=52462340",
+    "documentOf": "lot",
+    "dateModified": "2026-12-20T11:14:12.597982+02:00",
+    "language": "uk"
+   },
+   {
+    "confidentiality": "public",
+    "documentType": "technicalSpecifications",
+    "description": "SHA1:2b3ddc4cd68a57abcc446ef9e5f097ea8f5d7cd5;SHA2-384:8945719ccae423e5cfea7a1110f3dd76251888a0f832841257e371fe57bc5f481cb0acdfde0880133dc50da13e844b69;Antivirus: ESET Antivirus",
+    "relatedItem": "4ab1738d5ca649088402c8efe5a16955",
+    "id": "ba7b40ffb8a343f88b6f0f6260dc2a04",
+    "datePublished": "2026-12-20T11:14:12.597982+02:00",
+    "hash": "md5:57df7a385a92cb5b7805aac43d4ca3c8",
+    "title": "Додаток _1_Технiчнi_та_якiснi_характеристики (кавомашина).docx",
+    "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "url": "https://public-docs.prozorro.gov.ua/get/3c93df48423447829e7ad2191ffbab4b?Signature=p%2Bja5tykMIxBiRlgXpu9UyMHZ4QqSs7lwDUO8ySn2GAa3CnBoWM2HZOiNhl8SL761iVZN0gV5xR4ZkpzfoqYBQ%3D%3D&KeyID=52462340",
+    "documentOf": "lot",
+    "dateModified": "2026-12-20T11:14:12.597982+02:00",
+    "language": "uk"
+   },
+   {
+    "confidentiality": "public",
+    "documentType": "technicalSpecifications",
+    "description": "SHA1:a95a96cb36019979fe8c32b777338e0ad9c6b158;SHA2-384:d670459b35ea80a087d4bf59989259d7b5f72f0c2e9a92dfc59f893892390bc95812a1514f18c9e1073d45c3bc8fe5c3;Antivirus: ESET Antivirus",
+    "relatedItem": "1b355c34d3574e91a1a44d39ac58b4f8",
+    "id": "0f945596316a4eca949eda3374696eaf",
+    "datePublished": "2026-12-20T11:14:12.597982+02:00",
+    "hash": "md5:7fead062ab8c2335be8dbcea718bdf82",
+    "title": "Додаток _1_Технiчнi_та_якiснi_характеристики (мікрохвильова).docx",
+    "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "url": "https://public-docs.prozorro.gov.ua/get/105c6ce035b74ff8b05ef21f708e5bde?Signature=sA1Z5JxiP8kpL0AdS6GXXxsBVisMC4mPBO34MGYKfLsWz1pGGZNHhJZyH2mZkrSxiA1MSIpR%2FbWbHZMnbbngBA%3D%3D&KeyID=52462340",
+    "documentOf": "lot",
+    "dateModified": "2026-12-20T11:14:12.597982+02:00",
+    "language": "uk"
+   },
+   {
+    "confidentiality": "public",
+    "documentType": "notice",
+    "description": "SHA1:d73c00668610b39147f78890207f58f0d80afee5;SHA2-384:1487d723c0e50680cea53cf72685d8ca9e5c1927166cb1c28256f41efacf1443a7bf2cbf3a8333e0bd6c69a1869f11ef;Antivirus: ESET Antivirus",
+    "id": "ac9a0d8bf3ae4035aeb66da9c2bc08bd",
+    "datePublished": "2026-12-20T11:15:20.775076+02:00",
+    "hash": "md5:afbed7e7f5987395e768effaafc95814",
+    "title": "sign.p7s",
+    "format": "application/pkcs7-signature",
+    "url": "https://public-docs.prozorro.gov.ua/get/aa2aa9984d3d4f25b6463a26194518db?Signature=JfUB7jvLy2nUgNWkp2BD8PP%2FmMBxa7eC%2BZfV16s2M38AUvtLqq1%2FnMlOQgKGXPgBjmbd5HnYTABJilBuGg%2BCBQ%3D%3D&KeyID=52462340",
+    "documentOf": "tender",
+    "dateModified": "2026-12-20T11:15:20.985190+02:00",
+    "language": "uk"
+   }
+  ],
+  "status": "active.tendering",
+  "title": "Електричні побутові прилади (мультилотова закупівля)",
+  "mainProcurementCategory": "goods",
+  "procurementMethod": "open",
+  "contractChangeRationaleTypes": {
+   "durationExtension": {
+    "description_en": "Extension of the period of the procurement contract duration and the term of obligations fulfilment regarding the transfer of goods, implementation of works and provision of services in case of documented objective circumstances that led to such extension, including circumstances of force majeure, delays in funding of procuring entitys expenditures, provided that such changes will not increase the sum of money specified in the procurement contract",
+    "title_en": "Clause 4, Part 5, Article 41",
+    "description_uk": "Продовження строку дії договору про закупівлю та строку виконання зобов’язань щодо передачі товару, виконання робіт, надання послуг у разі виникнення документально підтверджених об’єктивних обставин, що спричинили таке продовження, у тому числі обставин непереборної сили, затримки фінансування витрат замовника, за умови що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю",
+    "title_uk": "Пункт 4 частини 5 статті 41",
+    "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+    "scheme": "LAW922"
+   },
+   "fiscalYearExtension": {
+    "description_en": "Еffect of the procurement contract may be extended for a period sufficient for conduction of the procurement procedure/simplified procurement at the beginning of the next year in volume that does not exceed 20% of the sum specified in the initial procurement contract concluded in the previous year, if expenditures for achieving this goal are approved in the prescribed manner",
+    "title_en": "Part 6 of Article 41",
+    "description_uk": "Дія договору про закупівлю може бути продовжена на строк, достатній для проведення процедури закупівлі/спрощеної закупівлі на початку наступного року в обсязі, що не перевищує 20 відсотків суми, визначеної в початковому договорі про закупівлю, укладеному в попередньому році, якщо видатки на досягнення цієї цілі затверджено в установленому порядку",
+    "title_uk": "Частина 6 статті 41",
+    "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+    "scheme": "LAW922"
+   },
+   "priceClarification": {
+    "description_en": "Drawing up a contract price, specified in accordance with the approved project documentation for the purchase contract, specified in paragraph three of part one of this article",
+    "title_en": "Clause 2, Part 7, Article 41",
+    "description_uk": "Складання договірної ціни, уточненої відповідно до затвердженої проектної документації до договору про закупівлю, зазначеного в абзаці третьому частини першої цієї статті",
+    "title_uk": "Пункт 2 частини 7 статті 41",
+    "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+    "scheme": "LAW922"
+   },
+   "itemPriceVariation": {
+    "description_en": "An increase in the price per unit of goods by up to 10 percent in proportion to the increase in the market price of such goods in the event of fluctuations in the market price of such goods, provided that such a change does not lead to an increase in the amount specified in the procurement contract; - no more than once every 90 days from the date of signing the procurement contract/making changes to such a contract regarding an increase in the price per unit of goods. The restriction on the timing of changes in the price per unit of goods does not apply in cases of changes in the terms of the contract for the procurement of gasoline and diesel fuel, natural gas, and electricity",
+    "title_en": "Clause 2, Part 5, Article 41",
+    "description_uk": "Збільшення ціни за одиницю товару до 10 відсотків пропорційно збільшенню ціни такого товару на ринку у разі коливання ціни такого товару на ринку за умови, що така зміна не призведе до збільшення суми, визначеної в договорі про закупівлю, - не частіше ніж один раз на 90 днів з моменту підписання договору про закупівлю/внесення змін до такого договору щодо збільшення ціни за одиницю товару. Обмеження щодо строків зміни ціни за одиницю товару не застосовується у випадках зміни умов договору про закупівлю бензину та дизельного пального, природного газу та електричної енергії",
+    "title_uk": "Пункт 2 частини 5 статті 41",
+    "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+    "scheme": "LAW922"
+   },
+   "priceReduction": {
+    "description_en": "Аpproval of price changes in the procurement contract in the direction of reduction (without changing the quantity (volume) and quality of goods, works and services), including in case of fluctuations in the price of goods on the market",
+    "title_en": "Clause 5, Part 5, Article 41",
+    "description_uk": "Погодження зміни ціни в договорі про закупівлю в бік зменшення (без зміни кількості (обсягу) та якості товарів, робіт і послуг), у тому числі у разі коливання ціни товару на ринку",
+    "title_uk": "Пункт 5 частини 5 статті 41",
+    "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+    "scheme": "LAW922"
+   },
+   "qualityImprovement": {
+    "description_en": "Іmprovement of the item's quality, provided that such improvement will not increase the sum of money specified in the procurement contract",
+    "title_en": "Clause 3, Part 5, Article 41",
+    "description_uk": "Покращення якості предмета закупівлі, за умови що таке покращення не призведе до збільшення суми, визначеної в договорі про закупівлю",
+    "title_uk": "Пункт 3 частини 5 статті 41",
+    "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+    "scheme": "LAW922"
+   },
+   "taxRate": {
+    "description_en": "Changes in the price in the purchase contract due to changes in tax and duty rates and/or changes in the conditions for granting tax benefits - in proportion to the change in such rates and/or tax benefits",
+    "title_en": "Clause 6, Part 5, Article 41",
+    "description_uk": "Зміни ціни в договорі про закупівлю у зв’язку зі зміною ставок податків і зборів та/або зміною умов щодо надання пільг з оподаткування - пропорційно до зміни таких ставок та/або пільг з оподаткування",
+    "title_uk": "Пункт 6 частини 5 статті 41",
+    "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+    "scheme": "LAW922"
+   },
+   "thirdParty": {
+    "description_en": "Changes in the consumer price index established in accordance with the legislation by state statistics bodies, changes in foreign currency exchange rates, changes in stock market quotes or Platts, ARGUS indicators of regulated prices (tariffs) and standards applied in the procurement contract, if the procurement contract establishes the procedure for changing the price",
+    "title_en": "Clause 7, Part 5, Article 41",
+    "description_uk": "Зміни встановленого згідно із законодавством органами державної статистики індексу споживчих цін, зміни курсу іноземної валюти, зміни біржових котирувань або показників Platts, ARGUS регульованих цін (тарифів) і нормативів, що застосовуються в договорі про закупівлю, у разі встановлення в договорі про закупівлю порядку зміни ціни",
+    "title_uk": "Пункт 7 частини 5 статті 41",
+    "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+    "scheme": "LAW922"
+   },
+   "volumeCuts": {
+    "description_en": "Reduction of the procurement's volume, particularly taking into account the actual expenditures of the procuring entity",
+    "title_en": "Clause 1, Part 5, Article 41",
+    "description_uk": "Зменшення обсягів закупівлі, зокрема з урахуванням фактичного обсягу видатків замовника",
+    "title_uk": "Пункт 1 частини 5 статті 41",
+    "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+    "scheme": "LAW922"
+   }
+  },
+  "submissionMethod": "electronicAuction",
+  "enquiryPeriod": {
+   "startDate": "2026-12-20T11:14:08.855695+02:00",
+   "endDate": "2026-12-24T10:00:00+02:00",
+   "clarificationsUntil": "2026-12-26T00:00:00+02:00"
+  },
+  "tenderPeriod": {
+   "startDate": "2026-12-24T10:00:00+02:00",
+   "endDate": "2026-12-29T10:00:00+02:00"
+  },
+  "items": [
+   {
+    "id": "5e6b1e25a20a48c9b958e3a1f07662ab",
+    "description": "Духова шафа HANSA BOES681021",
+    "unit": {
+     "name": "штука",
+     "code": "H87"
+    },
+    "quantity": 2,
+    "classification": {
+     "description": "Електричні побутові прилади",
+     "scheme": "ДК021",
+     "id": "39710000-2"
+    },
+    "deliveryDate": {
+     "endDate": "2027-01-15T00:00:00+02:00"
+    },
+    "deliveryAddress": {
+     "locality": "м. Орілька",
+     "region": "Харківська область",
+     "countryName": "Україна"
+    },
+    "relatedLot": "397b547dd8004c7594dbd98b63f77e2d"
+   },
+   {
+    "id": "0901d0f819cb49e6a985911a07577743",
+    "description": "Міксер планетарний Zelmer ZKR9100 Kitchen Connect Pro",
+    "unit": {
+     "name": "штука",
+     "code": "H87"
+    },
+    "quantity": 3,
+    "classification": {
+     "description": "Електричні побутові прилади",
+     "scheme": "ДК021",
+     "id": "39710000-2"
+    },
+    "deliveryDate": {
+     "endDate": "2027-01-15T00:00:00+02:00"
+    },
+    "deliveryAddress": {
+     "locality": "м. Орілька",
+     "region": "Харківська область",
+     "countryName": "Україна"
+    },
+    "relatedLot": "9bff0d6e5cde4912aabbe79c617ebb2c"
+   },
+   {
+    "id": "5e1d3efc90cc4f58bc9582d571aa1fd8",
+    "description": "Кавомашина автоматична Philips LatteGo Pro Series 8000 Café Arimis EP8757/20",
+    "unit": {
+     "name": "штука",
+     "code": "H87"
+    },
+    "quantity": 2,
+    "classification": {
+     "description": "Електричні побутові прилади",
+     "scheme": "ДК021",
+     "id": "39710000-2"
+    },
+    "deliveryDate": {
+     "endDate": "2027-01-15T00:00:00+02:00"
+    },
+    "deliveryAddress": {
+     "locality": "м. Орілька",
+     "region": "Харківська область",
+     "countryName": "Україна"
+    },
+    "relatedLot": "4ab1738d5ca649088402c8efe5a16955"
+   },
+   {
+    "id": "3d71bb46bda24eb19c2264757a644b6a",
+    "description": "Мікрохвильова піч GORENJE MO17E1BN",
+    "unit": {
+     "name": "штука",
+     "code": "H87"
+    },
+    "quantity": 3,
+    "classification": {
+     "description": "Електричні побутові прилади",
+     "scheme": "ДК021",
+     "id": "39710000-2"
+    },
+    "deliveryDate": {
+     "endDate": "2027-01-15T00:00:00+02:00"
+    },
+    "deliveryAddress": {
+     "locality": "м. Орілька",
+     "region": "Харківська область",
+     "countryName": "Україна"
+    },
+    "relatedLot": "1b355c34d3574e91a1a44d39ac58b4f8"
+   }
+  ],
+  "procurementMethodType": "belowThreshold",
+  "awardCriteria": "lowestCost",
+  "procuringEntity": {
+   "name": "Військова частина А7039",
+   "identifier": {
+    "scheme": "UA-EDR",
+    "id": "26624181",
+    "legalName": "Військова частина А7039"
+   },
+   "address": {
+    "streetAddress": "Сєвєродонецьк",
+    "locality": "Сєвєродонецьк",
+    "region": "Луганська область",
+    "postalCode": "93408",
+    "countryName": "Україна"
+   },
+   "kind": "defense"
+  },
+  "value": {
+   "currency": "UAH",
+   "valueAddedTaxIncluded": true,
+   "amount": 160897.31
+  },
+  "lots": [
+   {
+    "title": "Духова шафа HANSA BOES681021",
+    "description": "",
+    "status": "active",
+    "id": "397b547dd8004c7594dbd98b63f77e2d",
+    "date": "2026-12-20T11:14:08.855695+02:00",
+    "value": {
+     "currency": "UAH",
+     "valueAddedTaxIncluded": true,
+     "amount": 20998
+    },
+    "minimalStep": {
+     "currency": "UAH",
+     "valueAddedTaxIncluded": true,
+     "amount": 104.99
+    },
+    "guarantee": {
+     "amount": 0,
+     "currency": "UAH"
+    },
+    "auctionPeriod": {
+     "startDate": "2026-12-30T15:28:20.383000+02:00",
+     "shouldStartAfter": "2026-12-30T00:00:00+02:00"
+    }
+   },
+   {
+    "title": "Міксер планетарний Zelmer ZKR9100 Kitchen Connect Pro",
+    "description": "",
+    "status": "active",
+    "id": "9bff0d6e5cde4912aabbe79c617ebb2c",
+    "date": "2026-12-20T11:14:08.855695+02:00",
+    "value": {
+     "currency": "UAH",
+     "valueAddedTaxIncluded": true,
+     "amount": 41721
+    },
+    "minimalStep": {
+     "currency": "UAH",
+     "valueAddedTaxIncluded": true,
+     "amount": 208.61
+    },
+    "guarantee": {
+     "amount": 0,
+     "currency": "UAH"
+    },
+    "auctionPeriod": {
+     "startDate": "2026-12-30T11:45:04.789000+02:00",
+     "shouldStartAfter": "2026-12-30T00:00:00+02:00"
+    }
+   },
+   {
+    "title": "Кавомашина автоматична Philips LatteGo Pro Series 8000 Café Arimis EP8757/20",
+    "description": "",
+    "status": "active",
+    "id": "4ab1738d5ca649088402c8efe5a16955",
+    "date": "2026-12-20T11:14:08.855695+02:00",
+    "value": {
+     "currency": "UAH",
+     "valueAddedTaxIncluded": true,
+     "amount": 87203.32
+    },
+    "minimalStep": {
+     "currency": "UAH",
+     "valueAddedTaxIncluded": true,
+     "amount": 436.02
+    },
+    "guarantee": {
+     "amount": 0,
+     "currency": "UAH"
+    },
+    "auctionPeriod": {
+     "startDate": "2026-12-30T15:48:21.948000+02:00",
+     "shouldStartAfter": "2026-12-30T00:00:00+02:00"
+    }
+   },
+   {
+    "title": "Мікрохвильова піч GORENJE MO17E1BN",
+    "description": "",
+    "status": "active",
+    "id": "1b355c34d3574e91a1a44d39ac58b4f8",
+    "date": "2026-12-20T11:14:08.855695+02:00",
+    "value": {
+     "currency": "UAH",
+     "valueAddedTaxIncluded": true,
+     "amount": 10974.99
+    },
+    "minimalStep": {
+     "currency": "UAH",
+     "valueAddedTaxIncluded": true,
+     "amount": 54.87
+    },
+    "guarantee": {
+     "amount": 0,
+     "currency": "UAH"
+    },
+    "auctionPeriod": {
+     "startDate": "2026-12-30T14:03:29.135000+02:00",
+     "shouldStartAfter": "2026-12-30T00:00:00+02:00"
+    }
+   }
+  ],
+  "noticePublicationDate": "2026-12-20T11:15:21.202452+02:00",
+  "id": "7bdb374cd3e04fc9a162f1cca0632985"
+ }
+}

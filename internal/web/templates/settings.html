@@ -1,0 +1,15 @@
+{{define "main"}}{{$b := .Body}}
+<h1>{{t "nav.settings"}}</h1>
+<section class="panel" aria-labelledby="lang"><h2 id="lang">{{t "settings.lang"}}</h2>
+<form method="post" action="/settings/lang" class="buttons"><button name="lang" value="uk" lang="uk"{{if eq .Lang "uk"}} aria-pressed="true"{{end}}>Українська</button><button name="lang" value="en" lang="en"{{if eq .Lang "en"}} aria-pressed="true"{{end}}>English</button></form></section>
+<section class="panel" aria-labelledby="calendar"><h2 id="calendar">{{t "settings.calendar"}}</h2>
+  {{if $b.Feed}}<p>{{t "settings.feed_once"}}</p><p class="secret"><code>{{$b.Feed}}</code></p>{{else}}<p>{{if .User.Calendar}}{{t "settings.feed_on"}}{{else}}{{t "settings.feed_hint"}}{{end}}</p>{{end}}
+  <form method="post" action="/settings/calendar" class="buttons"><button name="action" value="new">{{if .User.Calendar}}{{t "settings.feed_renew"}}{{else}}{{t "settings.feed_new"}}{{end}}</button>{{if .User.Calendar}}<button class="bad" name="action" value="off">{{t "settings.feed_off"}}</button>{{end}}</form></section>
+<section class="panel" aria-labelledby="pass"><h2 id="pass">{{t "settings.password"}}</h2>
+<form method="post" action="/settings/password" class="stack">
+  <input type="hidden" name="username" value="{{.User.Login}}" autocomplete="username">
+  <div class="field"><label for="old">{{t "settings.old"}}</label><input id="old" type="password" name="old" required maxlength="200" autocomplete="current-password" {{invalid $b.ErrField "old"}}><p class="hint" id="old-hint"></p>{{template "err" dict "form" $b "name" "old"}}</div>
+  <div class="field"><label for="new">{{t "settings.new"}}</label><input id="new" type="password" name="new" required minlength="{{$b.MinPassword}}" maxlength="200" autocomplete="new-password" {{invalid $b.ErrField "new"}}><p class="hint" id="new-hint">{{t "settings.new_hint" $b.MinPassword}}</p>{{template "err" dict "form" $b "name" "new"}}</div>
+  <div class="field"><label for="repeat">{{t "settings.repeat"}}</label><input id="repeat" type="password" name="repeat" required maxlength="200" autocomplete="new-password" {{invalid $b.ErrField "repeat"}}><p class="hint" id="repeat-hint"></p>{{template "err" dict "form" $b "name" "repeat"}}</div>
+  <button class="main">{{t "settings.save_password"}}</button><p class="hint">{{t "settings.password_hint"}}</p></form></section>
+{{end}}

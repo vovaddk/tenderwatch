@@ -1,0 +1,45 @@
+{{define "main"}}{{$b := .Body}}{{$c := $b.C}}
+<p class="crumb"><a href="/channels">{{t "nav.channels"}}</a></p>
+<h1>{{line 100 .Title}}</h1>
+{{if $c.Error}}<p class="flash flash-bad">{{t "channel.refused_hint"}} <code>{{line 200 $c.Error}}</code></p>{{end}}
+{{if $c.ID}}<section class="panel" aria-labelledby="link"><h2 id="link">{{t "channel.chat"}}</h2>
+  {{if $b.Code}}
+    <p>{{t "channel.code_hint" (when $b.Until)}}</p>
+    <p class="secret"><code>/start {{$b.Code}}</code></p>
+    {{if $b.Bot}}<p><a class="button main" href="https://t.me/{{$b.Bot}}?start={{$b.Code}}" rel="noopener noreferrer external">{{t "channel.open_bot" $b.Bot}}</a> <a class="button" href="https://t.me/{{$b.Bot}}?startgroup={{$b.Code}}" rel="noopener noreferrer external">{{t "channel.open_group"}}</a></p>{{end}}
+  {{else}}
+    <p>{{if $c.Linked}}{{t "channel.linked_hint"}}{{else}}{{t "channel.not_linked_hint"}}{{end}}</p>
+  {{end}}
+  <div class="buttons"><form method="post" action="/channels/{{$c.ID}}/link"><button class="{{if not (or $c.Linked $b.Code)}}main{{end}}">{{if $c.Linked}}{{t "channel.relink"}}{{else}}{{t "channel.link"}}{{end}}</button></form>
+  {{if and $c.Linked $c.Enabled}}<form method="post" action="/channels/{{$c.ID}}/test"><button>{{t "channel.test"}}</button></form>{{end}}</div>
+</section>{{end}}
+<form method="post" action="/channels/save" class="sheet" aria-label="{{t "channel.settings"}}">
+  <input type="hidden" name="id" value="{{$c.ID}}">
+  <div class="pair">
+  <div class="field"><label for="name">{{t "rule.name"}}</label><input id="name" name="name" value="{{$c.Name}}" required maxlength="100" {{invalid $c.ErrField "name"}}><p class="hint" id="name-hint">{{t "channel.name_hint"}}</p>{{template "err" dict "form" $c "name" "name"}}</div>
+  <div class="field"><label for="owner">{{t "channel.owner"}}</label><select id="owner" name="owner" aria-describedby="owner-hint"><option value="0">{{t "channel.shared"}}</option>{{range $b.People}}<option value="{{.ID}}"{{if eq .ID $c.Owner}} selected{{end}}>{{line 60 .Name}}</option>{{end}}</select><p class="hint" id="owner-hint">{{t "channel.owner_hint"}}</p></div>
+  </div>
+  <fieldset><legend>{{t "channel.when"}}</legend>
+    <div class="check"><input type="radio" id="instant" name="mode" value="instant"{{if eq $c.Mode "instant"}} checked{{end}}><label for="instant">{{t "channel.instant"}}</label></div>
+    <div class="check"><input type="radio" id="digest" name="mode" value="digest"{{if eq $c.Mode "digest"}} checked{{end}}><label for="digest">{{t "channel.digest"}}</label></div></fieldset>
+  <div class="trio">
+    <div class="field"><label for="digestAt">{{t "channel.digest_at"}}</label><input type="time" id="digestAt" name="digestAt" value="{{$c.DigestAt}}" required {{invalid $c.ErrField "digestAt"}}><p class="hint" id="digestAt-hint">{{t "channel.digest_at_hint"}}</p>{{template "err" dict "form" $c "name" "digestAt"}}</div>
+    <div class="field"><label for="quietFrom">{{t "channel.quiet_from"}}</label><input type="time" id="quietFrom" name="quietFrom" value="{{$c.QuietFrom}}" required {{invalid $c.ErrField "quietFrom"}}><p class="hint" id="quietFrom-hint">{{t "channel.quiet_hint"}}</p>{{template "err" dict "form" $c "name" "quietFrom"}}</div>
+    <div class="field"><label for="quietTo">{{t "channel.quiet_to"}}</label><input type="time" id="quietTo" name="quietTo" value="{{$c.QuietTo}}" required {{invalid $c.ErrField "quietTo"}}><p class="hint" id="quietTo-hint">{{t "channel.quiet_off"}}</p>{{template "err" dict "form" $c "name" "quietTo"}}</div>
+  </div>
+  <fieldset><legend>{{t "channel.reminders"}}</legend><div class="row-checks">{{range $b.Choices}}<div class="check"><input type="checkbox" id="rem{{.}}" name="reminders" value="{{.}}"{{if $c.HasReminder .}} checked{{end}}><label for="rem{{.}}">{{ahead .}}</label></div>{{end}}</div></fieldset>
+  <fieldset><legend>{{t "channel.follow"}}</legend>
+    <div class="check"><input type="radio" id="ftaken" name="follow" value="taken"{{if eq $c.Follow "taken"}} checked{{end}}><label for="ftaken">{{t "channel.follow_taken"}}</label></div>
+    <div class="check"><input type="radio" id="fall" name="follow" value="all"{{if eq $c.Follow "all"}} checked{{end}}><label for="fall">{{t "channel.follow_all"}}</label></div></fieldset>
+  <fieldset><legend>{{t "channel.unknown"}}</legend>
+    <p class="hint">{{t "channel.unknown_hint"}}</p>
+    <div class="check"><input type="radio" id="hold" name="onUnknown" value="hold"{{if eq $c.OnUnknown "hold"}} checked{{end}}><label for="hold">{{t "channel.hold"}}</label></div>
+    <div class="check"><input type="radio" id="resend" name="onUnknown" value="resend"{{if eq $c.OnUnknown "resend"}} checked{{end}}><label for="resend">{{t "channel.resend"}}</label></div></fieldset>
+  <fieldset><legend>{{t "settings.lang"}}</legend><div class="row-checks">
+    <div class="check"><input type="radio" id="luk" name="lang" value="uk"{{if eq $c.Lang "uk"}} checked{{end}}><label for="luk" lang="uk">Українська</label></div>
+    <div class="check"><input type="radio" id="len" name="lang" value="en"{{if eq $c.Lang "en"}} checked{{end}}><label for="len" lang="en">English</label></div></div></fieldset>
+  <div class="check"><input type="checkbox" id="enabled" name="enabled" value="1"{{if $c.Enabled}} checked{{end}}><label for="enabled">{{t "channel.enabled"}}</label></div>
+  <div class="actions"><button class="main">{{t "channel.save"}}</button></div>
+</form>
+{{if $c.ID}}<details class="danger"><summary>{{t "channel.delete"}}</summary><p>{{t "channel.delete_hint"}}</p><form method="post" action="/channels/{{$c.ID}}/delete"><button class="bad">{{t "channel.delete_yes"}}</button></form></details>{{end}}
+{{end}}

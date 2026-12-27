@@ -1,0 +1,79 @@
+{{define "main"}}{{$b := .Body}}{{$f := $b.Form}}
+<p class="crumb"><a href="/rules">{{t "nav.rules"}}</a></p>
+<h1>{{.Title}}</h1>
+{{with $b.Preview}}
+<section class="preview" id="preview" aria-labelledby="pv">
+  <h2 id="pv">{{t "preview.title"}}</h2>
+  <p class="score"><b>{{.Found}}</b> {{t "preview.of" .Searched}} <span>{{t "preview.open" .Open}}</span></p>
+  <p class="meta">{{t "preview.since" (when .Since)}} {{t "preview.note"}}</p>
+  {{if $b.Terms}}<ul class="counts" aria-label="{{t "preview.terms"}}">{{range $b.Terms}}<li{{if not .Count}} class="zero"{{end}}><span class="term{{if .Code}} code{{end}}">{{line 60 .Term}}</span> {{.Count}}</li>{{end}}</ul>{{end}}
+  {{if .Tenders}}<ol class="found">{{range .Tenders}}<li>
+    <p class="found-title">{{line 220 .Tender.Title}}</p>
+    <p class="meta">{{line 100 .Tender.Buyer.Name}} · {{money .Tender.Value}} · {{status .Tender.Status}}{{if .Tender.TenderEnd}} · {{t "tg.deadline"}} {{whenp .Tender.TenderEnd}}{{end}}</p>
+    <p class="why">{{template "found" .Result.Reasons}}{{template "notes" .Result.Notes}}</p></li>{{end}}</ol>
+  {{if gt .Found (len .Tenders)}}<p class="meta">{{t "preview.more" (sub .Found (len .Tenders))}}</p>{{end}}
+  {{else}}<p>{{t "preview.empty"}}</p>{{end}}
+</section>
+{{end}}
+<form method="post" action="/rules/check" class="sheet" aria-label="{{.Title}}">
+  <input type="hidden" name="id" value="{{$f.ID}}"><input type="hidden" name="checked" value="{{$f.Checked}}">
+  <div class="field"><label for="name">{{t "rule.name"}}</label>
+    <input id="name" name="name" value="{{$f.Name}}" required maxlength="100" {{invalid $f.ErrField "name"}}>
+    <p class="hint" id="name-hint">{{t "rule.name_hint"}}</p>{{template "err" dict "form" $f "name" "name"}}</div>
+
+  <div class="pair">
+  <div class="field"><label for="words">{{t "rule.words"}}</label>
+    <textarea id="words" name="words" rows="7" spellcheck="false" {{invalid $f.ErrField "words"}}>{{$f.Words}}</textarea>
+    <p class="hint" id="words-hint">{{t "rule.words_hint"}}</p>{{template "err" dict "form" $f "name" "words"}}</div>
+  <div class="field"><label for="minus">{{t "rule.minus"}}</label>
+    <textarea id="minus" name="minus" rows="7" spellcheck="false" {{invalid $f.ErrField "minus"}}>{{$f.Minus}}</textarea>
+    <p class="hint" id="minus-hint">{{t "rule.minus_hint"}}</p>{{template "err" dict "form" $f "name" "minus"}}</div>
+  </div>
+  <details class="help"><summary>{{t "rule.syntax"}}</summary><dl>
+    <div><dt><code>{{t "syntax.word"}}</code></dt><dd>{{t "syntax.word_hint"}}</dd></div>
+    <div><dt><code>{{t "syntax.phrase"}}</code></dt><dd>{{t "syntax.phrase_hint"}}</dd></div>
+    <div><dt><code>{{t "syntax.exact"}}</code></dt><dd>{{t "syntax.exact_hint"}}</dd></div>
+    <div><dt><code>{{t "syntax.prefix"}}</code></dt><dd>{{t "syntax.prefix_hint"}}</dd></div></dl></details>
+
+  <div class="pair">
+  <div class="field"><label for="codes">{{t "rule.codes"}}</label>
+    <textarea id="codes" name="codes" rows="4" spellcheck="false" {{invalid $f.ErrField "codes"}}>{{$f.Codes}}</textarea>
+    <p class="hint" id="codes-hint">{{t "rule.codes_hint"}}</p>{{template "err" dict "form" $f "name" "codes"}}</div>
+  <div class="field"><label for="excludeCodes">{{t "rule.exclude_codes"}}</label>
+    <textarea id="excludeCodes" name="excludeCodes" rows="4" spellcheck="false" {{invalid $f.ErrField "excludeCodes"}}>{{$f.ExcludeCodes}}</textarea>
+    <p class="hint" id="excludeCodes-hint">{{t "rule.exclude_codes_hint"}}</p>{{template "err" dict "form" $f "name" "excludeCodes"}}</div>
+  </div>
+
+  <div class="pair">
+  <fieldset><legend>{{t "rule.combine"}}</legend>
+    <div class="check"><input type="radio" id="any" name="combine" value="any"{{if ne $f.Combine "all"}} checked{{end}}><label for="any">{{t "rule.any"}}</label></div>
+    <div class="check"><input type="radio" id="all" name="combine" value="all"{{if eq $f.Combine "all"}} checked{{end}}><label for="all">{{t "rule.all"}}</label></div></fieldset>
+  <fieldset><legend>{{t "rule.scope"}}</legend>
+    <div class="check"><input type="radio" id="smain" name="scope" value="main"{{if ne $f.Scope "full"}} checked{{end}}><label for="smain">{{t "rule.scope_main"}}</label></div>
+    <div class="check"><input type="radio" id="sfull" name="scope" value="full"{{if eq $f.Scope "full"}} checked{{end}}><label for="sfull">{{t "rule.scope_full"}}</label></div></fieldset>
+  </div>
+
+  <div class="pair">
+  <div class="field"><label for="minAmount">{{t "rule.min"}}</label><input id="minAmount" name="minAmount" value="{{$f.MinAmount}}" inputmode="decimal" maxlength="24" {{invalid $f.ErrField "minAmount"}}><p class="hint" id="minAmount-hint">{{t "rule.min_hint"}}</p>{{template "err" dict "form" $f "name" "minAmount"}}</div>
+  <div class="field"><label for="maxAmount">{{t "rule.max"}}</label><input id="maxAmount" name="maxAmount" value="{{$f.MaxAmount}}" inputmode="decimal" maxlength="24" {{invalid $f.ErrField "maxAmount"}}><p class="hint" id="maxAmount-hint">{{t "rule.max_hint"}}</p>{{template "err" dict "form" $f "name" "maxAmount"}}</div>
+  </div>
+
+  <details class="choice"{{if $f.Regions}} open{{end}}><summary>{{t "rule.regions"}} <small>{{if $f.Regions}}{{t "rule.chosen" (len $f.Regions)}}{{else}}{{t "rule.all_regions"}}{{end}}</small></summary>
+    <fieldset class="grid"><legend class="hidden">{{t "rule.regions"}}</legend>{{range $i, $x := $b.Regions}}<div class="check"><input type="checkbox" id="r{{$i}}" name="regions" value="{{$x}}"{{if $f.HasRegion $x}} checked{{end}}><label for="r{{$i}}">{{region $x}}</label></div>{{end}}</fieldset></details>
+  <details class="choice"{{if $f.Methods}} open{{end}}><summary>{{t "rule.methods"}} <small>{{if $f.Methods}}{{t "rule.chosen" (len $f.Methods)}}{{else}}{{t "rule.all_methods"}}{{end}}</small></summary>
+    <fieldset class="grid"><legend class="hidden">{{t "rule.methods"}}</legend>{{range $i, $x := $b.Methods}}<div class="check"><input type="checkbox" id="m{{$i}}" name="methods" value="{{$x}}"{{if $f.HasMethod $x}} checked{{end}}><label for="m{{$i}}">{{method $x}}</label></div>{{end}}</fieldset></details>
+  <details class="choice"{{if or $f.Buyers (eq $f.ErrField "buyers")}} open{{end}}><summary>{{t "rule.buyers"}} <small>{{if $f.Buyers}}{{t "rule.set"}}{{else}}{{t "rule.all_buyers"}}{{end}}</small></summary>
+    <div class="field"><label for="buyers">{{t "rule.buyers_label"}}</label><textarea id="buyers" name="buyers" rows="3" inputmode="numeric" {{invalid $f.ErrField "buyers"}}>{{$f.Buyers}}</textarea><p class="hint" id="buyers-hint">{{t "rule.buyers_hint"}}</p>{{template "err" dict "form" $f "name" "buyers"}}</div></details>
+
+  <fieldset><legend>{{t "rule.channels"}}</legend>
+    {{range $b.Channels}}<div class="check"><input type="checkbox" id="c{{.ID}}" name="channels" value="{{.ID}}"{{if $f.HasChannel .ID}} checked{{end}}><label for="c{{.ID}}">{{line 100 .Name}}</label></div>{{else}}<p class="hint">{{t "rule.no_channels"}} <a href="/channels/new">{{t "channels.new"}}</a></p>{{end}}</fieldset>
+  <div class="check"><input type="checkbox" id="active" name="active" value="1"{{if $f.Active}} checked{{end}}><label for="active">{{t "rule.active"}}</label></div>
+
+  <div class="actions">
+    <div class="field inline"><label for="weeks">{{t "preview.period"}}</label><select id="weeks" name="weeks">{{range $b.Weeks}}<option value="{{.}}"{{if eq . $f.Weeks}} selected{{end}}>{{n "preview.weeks" .}}</option>{{end}}</select></div>
+    <button class="{{if not $b.CanSave}}main{{end}}">{{t "preview.check"}}</button>
+    {{if $b.CanSave}}<button class="main" formaction="/rules/save">{{t "rule.save"}}</button>{{else}}<p class="hint">{{t "rule.check_first"}}</p>{{end}}
+  </div>
+</form>
+{{if $f.ID}}<details class="danger"><summary>{{t "rule.delete"}}</summary><p>{{t "rule.delete_hint"}}</p><form method="post" action="/rules/{{$f.ID}}/delete"><button class="bad">{{t "rule.delete_yes"}}</button></form></details>{{end}}
+{{end}}

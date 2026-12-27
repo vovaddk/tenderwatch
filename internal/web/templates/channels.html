@@ -1,0 +1,11 @@
+{{define "main"}}
+<div class="head"><h1>{{t "nav.channels"}}</h1><a class="button main" href="/channels/new">{{t "channels.new"}}</a></div>
+{{if .Body}}<ul class="cards">{{range .Body}}
+<li class="card{{if not .Enabled}} card-off{{end}}">
+  <h2><a href="/channels/{{.ID}}">{{line 100 .Name}}</a>
+  {{if .Error}}<span class="tag tag-hot">{{t "channel.refused"}}</span>{{else if not .Enabled}}<span class="tag">{{t "rules.off"}}</span>{{else if .Linked}}<span class="tag tag-good">{{t "channel.linked"}}</span>{{else}}<span class="tag tag-warm">{{t "channel.not_linked"}}</span>{{end}}</h2>
+  <p class="meta">{{if eq .Mode "digest"}}{{t "channel.digest_daily" .DigestAt}}{{else}}{{t "channel.instant"}}{{end}}{{if .Quiet}} · {{t "channel.quiet_short" .QuietFrom .QuietTo}}{{end}} · {{n "channel.rules" .Rules}}{{if .Waiting}} · {{t "channel.waiting" .Waiting}}{{end}}</p>
+  {{if .Unclear}}<p><a class="tag tag-warm" href="/status#unclear">{{t "channel.unclear" .Unclear}}</a></p>{{end}}
+</li>{{end}}</ul>
+{{else}}<div class="empty"><h2>{{t "channels.empty"}}</h2><p>{{t "channels.empty_hint"}}</p></div>{{end}}
+{{end}}

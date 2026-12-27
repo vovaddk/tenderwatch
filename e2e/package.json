@@ -1,0 +1,17 @@
+{
+  "name": "tenderwatch-e2e",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "playwright test --grep-invert @pictures",
+    "pictures": "playwright test --project=chromium --grep @pictures",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "1.65.2",
+    "@types/node": "^26.6.12",
+    "playwright-core": "1.65.2",
+    "typescript": "^7.1.2"
+  }
+}

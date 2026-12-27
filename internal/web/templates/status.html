@@ -1,0 +1,23 @@
+{{define "main"}}{{$b := .Body}}
+<h1>{{t "nav.status"}}</h1>
+<div class="lamps">
+  <section class="lamp {{if and $b.Fresh (not $b.FeedError)}}lamp-good{{else}}lamp-bad{{end}}"><h2>Prozorro</h2>
+    <p class="big">{{if not $b.Started}}{{t "status.not_started"}}{{else if $b.FeedError}}{{t "status.failing"}}{{else if $b.Fresh}}{{t "status.fresh"}}{{else}}{{t "status.behind"}}{{end}}</p>
+    {{if $b.Started}}<dl><div><dt>{{t "status.feed_time"}}</dt><dd>{{whenp $b.FeedTime}}</dd></div><div><dt>{{t "status.caught_up"}}</dt><dd>{{whenp $b.CaughtUp}}</dd></div><div><dt>{{t "status.from"}}</dt><dd>{{whenp $b.From}}</dd></div></dl>{{end}}
+    {{if $b.FeedError}}<p class="err">{{whenp $b.FeedErrorAt}}: {{line 300 $b.FeedError}}</p>{{end}}</section>
+  <section class="lamp {{if $b.QueueFailing}}lamp-warm{{else}}lamp-good{{end}}"><h2>{{t "status.tenders"}}</h2>
+    <p class="big">{{$b.Tenders}}</p>
+    <dl><div><dt>{{t "status.open"}}</dt><dd>{{$b.Open}}</dd></div><div><dt>{{t "status.queue"}}</dt><dd>{{$b.Queue}}</dd></div><div><dt>{{t "status.queue_failing"}}</dt><dd>{{$b.QueueFailing}}</dd></div><div><dt>{{t "status.changes"}}</dt><dd>{{$b.Changes}}</dd></div></dl>
+    {{if $b.QueueError}}<p class="err">{{line 300 $b.QueueError}}</p>{{end}}</section>
+  <section class="lamp {{if $b.TelegramError}}lamp-bad{{else if $b.Unclear}}lamp-warm{{else}}lamp-good{{end}}"><h2>Telegram</h2>
+    <p class="big">{{if $b.TelegramError}}{{t "status.failing"}}{{else}}{{t "status.sent" $b.Sent}}{{end}}</p>
+    <dl><div><dt>{{t "status.waiting"}}</dt><dd>{{$b.Waiting}}</dd></div><div><dt>{{t "status.unclear"}}</dt><dd>{{len $b.Unclear}}</dd></div><div><dt>{{t "status.failed"}}</dt><dd>{{len $b.Failed}}</dd></div></dl>
+    {{if $b.TelegramError}}<p class="err">{{whenp $b.TelegramErrorAt}}: {{line 300 $b.TelegramError}}</p>{{end}}</section>
+</div>
+{{if $b.Unclear}}<section aria-labelledby="unclear"><h2 id="unclear">{{t "status.unclear_title"}}</h2><p>{{t "status.unclear_hint"}}</p>{{template "doubts" $b.Unclear}}</section>{{end}}
+{{if $b.Failed}}<section aria-labelledby="failed"><h2 id="failed">{{t "status.failed_title"}}</h2>{{template "doubts" $b.Failed}}</section>{{end}}
+{{end}}
+{{define "doubts"}}<ul class="doubts">{{range .}}<li>
+  <div><p id="d{{.ID}}">{{if .TenderID}}<a href="/tenders/{{.TenderID}}">{{line 160 .Title}}</a>{{else}}{{t (printf "kind.%s" .Kind)}}{{end}}</p>
+  <p class="meta">{{t (printf "kind.%s" .Kind)}} · {{line 60 .Channel}} · {{whenp .At}}{{if .Error}} · {{line 200 .Error}}{{end}}</p></div>
+  <div class="buttons">{{if eq .State "unknown"}}<form method="post" action="/status/{{.ID}}/arrived"><button aria-describedby="d{{.ID}}">{{t "status.arrived"}}</button></form>{{end}}<form method="post" action="/status/{{.ID}}/again"><button aria-describedby="d{{.ID}}">{{t "status.again"}}</button></form></div></li>{{end}}</ul>{{end}}

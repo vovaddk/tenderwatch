@@ -1,0 +1,227 @@
+{
+ "data": {
+  "mainProcurementCategory": "services",
+  "status": "active.tendering",
+  "title": "Повторний другий етап відбору учасників для визначення управителя складним активом, актив: корпоративні права ТОВ «БМ Проект», цілісний майновий комплекс ПрАТ «Сегежа Оріана Україна», рухоме майно ТОВ «Сегежа Пекеджинг Україна»",
+  "title_en": "Repeated second stage of the selection of participants for the selection of a manager of a complex asset, Asset: Corporate rights of LLC “BM Proekt”, the integrated property complex of PJSC “Segezha Oriana Ukraine”, and movable property of LLC “Segezha Packaging Ukraine”.",
+  "documents": [
+   {
+    "confidentiality": "public",
+    "documentType": "biddingDocuments",
+    "title": "ОГОЛОШЕННЯ (СЕГЕЖА).docx",
+    "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "language": "uk",
+    "id": "4b666ca44c3648e4ba5c41cf6020cf58",
+    "datePublished": "2026-12-24T15:35:56.163276+02:00",
+    "hash": "md5:20d2a3f871ad3009d7c5e3178d112832",
+    "url": "https://public-docs.prozorro.gov.ua/get/4251ccc197b348dca7f4cf112c743ec5?Signature=P9S2s44QK0qs6Yi8KDpcNsdZmSK5oddsbA%2BoTg8BtJDkfQm6WSA3TTR1gx54STuu8SYbxqKcueJxjdUIPJUECA%3D%3D&KeyID=52462340",
+    "documentOf": "tender",
+    "dateModified": "2026-12-24T15:35:56.163276+02:00"
+   },
+   {
+    "confidentiality": "public",
+    "title": "Додаток 1 до Оголошення.pdf",
+    "format": "application/pdf",
+    "language": "uk",
+    "id": "93d06600c7e34a1f8e29362c89b246f0",
+    "datePublished": "2026-12-24T15:35:56.163276+02:00",
+    "hash": "md5:6c43041c0b517b6b8edef14d7b4b4617",
+    "url": "https://public-docs.prozorro.gov.ua/get/ba1a3b9e498c4338a5bd4ee76dc003cf?Signature=HRS9LkL5B3YVmbbxfDAr3GHHUXE5WZFT35PKWd%2FG2d%2Byoszx8UVfrcdG%2FuKZ5MJ6dcRk9e8e7gs%2BiLZWczFrCw%3D%3D&KeyID=52462340",
+    "documentOf": "tender",
+    "dateModified": "2026-12-24T15:35:56.163276+02:00"
+   },
+   {
+    "confidentiality": "public",
+    "documentType": "contractProforma",
+    "title": "Додаток 2 до ОГОЛОШЕННЯ.docx",
+    "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "language": "uk",
+    "id": "9b65a3b95cd04165be415e7aed05e353",
+    "datePublished": "2026-12-24T15:35:56.163276+02:00",
+    "hash": "md5:d5652900739e627de3dbf767668ae046",
+    "url": "https://public-docs.prozorro.gov.ua/get/276768bdfb9b4a74b0ca1255ba179e4b?Signature=BCm4mmyLm0yd1aksobnnSNbjKrhfKo4gn6a1jkb171IbP99VuuZpFVTF7nbvRJesA2FCNUO2J6DWjMpemW9ZDg%3D%3D&KeyID=52462340",
+    "documentOf": "tender",
+    "dateModified": "2026-12-24T15:35:56.163276+02:00"
+   },
+   {
+    "confidentiality": "public",
+    "documentType": "notice",
+    "title": "sign.p7s",
+    "format": "application/pkcs7-signature",
+    "language": "uk",
+    "id": "19a832ff6a2d486999f92ebfff64c382",
+    "datePublished": "2026-12-24T15:36:12.946989+02:00",
+    "hash": "md5:1741f9af420703916222157d5eab76af",
+    "url": "https://public-docs.prozorro.gov.ua/get/1e3d1bdfd22b4f57ae46255930622666?Signature=soPLYTavsFxURhUeDYYZBEXdrsuczb7C2tyDy1OktGM1MtJ9rjOKEwM9KXFh7xn9p%2BKD9Vh3W%2Foei0Ob72aPDA%3D%3D&KeyID=52462340",
+    "documentOf": "tender",
+    "dateModified": "2026-12-24T15:36:12.946989+02:00"
+   }
+  ],
+  "description": "",
+  "procurementMethod": "open",
+  "date": "2026-12-24T15:36:15.603410+02:00",
+  "dateModified": "2026-12-24T15:36:15.603410+02:00",
+  "dateCreated": "2026-12-24T15:35:55.256429+02:00",
+  "tenderID": "UA-2026-12-24-015610-a",
+  "qualificationPeriod": {
+   "startDate": "2027-01-22T00:00:00+02:00",
+   "endDate": "2027-02-05T00:00:00+02:00"
+  },
+  "contractChangeRationaleTypes": {
+   "durationExtension": {
+    "description_en": "Extension of the period of the procurement contract duration and the term of obligations fulfilment regarding the transfer of goods, implementation of works and provision of services in case of documented objective circumstances that led to such extension, including circumstances of force majeure, delays in funding of procuring entitys expenditures, provided that such changes will not increase the sum of money specified in the procurement contract",
+    "title_en": "Clause 4, Part 5, Article 41",
+    "description_uk": "Продовження строку дії договору про закупівлю та строку виконання зобов’язань щодо передачі товару, виконання робіт, надання послуг у разі виникнення документально підтверджених об’єктивних обставин, що спричинили таке продовження, у тому числі обставин непереборної сили, затримки фінансування витрат замовника, за умови що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю",
+    "title_uk": "Пункт 4 частини 5 статті 41",
+    "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+    "scheme": "LAW922"
+   },
+   "fiscalYearExtension": {
+    "description_en": "Еffect of the procurement contract may be extended for a period sufficient for conduction of the procurement procedure/simplified procurement at the beginning of the next year in volume that does not exceed 20% of the sum specified in the initial procurement contract concluded in the previous year, if expenditures for achieving this goal are approved in the prescribed manner",
+    "title_en": "Part 6 of Article 41",
+    "description_uk": "Дія договору про закупівлю може бути продовжена на строк, достатній для проведення процедури закупівлі/спрощеної закупівлі на початку наступного року в обсязі, що не перевищує 20 відсотків суми, визначеної в початковому договорі про закупівлю, укладеному в попередньому році, якщо видатки на досягнення цієї цілі затверджено в установленому порядку",
+    "title_uk": "Частина 6 статті 41",
+    "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+    "scheme": "LAW922"
+   },
+   "priceClarification": {
+    "description_en": "Drawing up a contract price, specified in accordance with the approved project documentation for the purchase contract, specified in paragraph three of part one of this article",
+    "title_en": "Clause 2, Part 7, Article 41",
+    "description_uk": "Складання договірної ціни, уточненої відповідно до затвердженої проектної документації до договору про закупівлю, зазначеного в абзаці третьому частини першої цієї статті",
+    "title_uk": "Пункт 2 частини 7 статті 41",
+    "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+    "scheme": "LAW922"
+   },
+   "itemPriceVariation": {
+    "description_en": "An increase in the price per unit of goods by up to 10 percent in proportion to the increase in the market price of such goods in the event of fluctuations in the market price of such goods, provided that such a change does not lead to an increase in the amount specified in the procurement contract; - no more than once every 90 days from the date of signing the procurement contract/making changes to such a contract regarding an increase in the price per unit of goods. The restriction on the timing of changes in the price per unit of goods does not apply in cases of changes in the terms of the contract for the procurement of gasoline and diesel fuel, natural gas, and electricity",
+    "title_en": "Clause 2, Part 5, Article 41",
+    "description_uk": "Збільшення ціни за одиницю товару до 10 відсотків пропорційно збільшенню ціни такого товару на ринку у разі коливання ціни такого товару на ринку за умови, що така зміна не призведе до збільшення суми, визначеної в договорі про закупівлю, - не частіше ніж один раз на 90 днів з моменту підписання договору про закупівлю/внесення змін до такого договору щодо збільшення ціни за одиницю товару. Обмеження щодо строків зміни ціни за одиницю товару не застосовується у випадках зміни умов договору про закупівлю бензину та дизельного пального, природного газу та електричної енергії",
+    "title_uk": "Пункт 2 частини 5 статті 41",
+    "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+    "scheme": "LAW922"
+   },
+   "priceReduction": {
+    "description_en": "Аpproval of price changes in the procurement contract in the direction of reduction (without changing the quantity (volume) and quality of goods, works and services), including in case of fluctuations in the price of goods on the market",
+    "title_en": "Clause 5, Part 5, Article 41",
+    "description_uk": "Погодження зміни ціни в договорі про закупівлю в бік зменшення (без зміни кількості (обсягу) та якості товарів, робіт і послуг), у тому числі у разі коливання ціни товару на ринку",
+    "title_uk": "Пункт 5 частини 5 статті 41",
+    "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+    "scheme": "LAW922"
+   },
+   "qualityImprovement": {
+    "description_en": "Іmprovement of the item's quality, provided that such improvement will not increase the sum of money specified in the procurement contract",
+    "title_en": "Clause 3, Part 5, Article 41",
+    "description_uk": "Покращення якості предмета закупівлі, за умови що таке покращення не призведе до збільшення суми, визначеної в договорі про закупівлю",
+    "title_uk": "Пункт 3 частини 5 статті 41",
+    "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+    "scheme": "LAW922"
+   },
+   "taxRate": {
+    "description_en": "Changes in the price in the purchase contract due to changes in tax and duty rates and/or changes in the conditions for granting tax benefits - in proportion to the change in such rates and/or tax benefits",
+    "title_en": "Clause 6, Part 5, Article 41",
+    "description_uk": "Зміни ціни в договорі про закупівлю у зв’язку зі зміною ставок податків і зборів та/або зміною умов щодо надання пільг з оподаткування - пропорційно до зміни таких ставок та/або пільг з оподаткування",
+    "title_uk": "Пункт 6 частини 5 статті 41",
+    "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+    "scheme": "LAW922"
+   },
+   "thirdParty": {
+    "description_en": "Changes in the consumer price index established in accordance with the legislation by state statistics bodies, changes in foreign currency exchange rates, changes in stock market quotes or Platts, ARGUS indicators of regulated prices (tariffs) and standards applied in the procurement contract, if the procurement contract establishes the procedure for changing the price",
+    "title_en": "Clause 7, Part 5, Article 41",
+    "description_uk": "Зміни встановленого згідно із законодавством органами державної статистики індексу споживчих цін, зміни курсу іноземної валюти, зміни біржових котирувань або показників Platts, ARGUS регульованих цін (тарифів) і нормативів, що застосовуються в договорі про закупівлю, у разі встановлення в договорі про закупівлю порядку зміни ціни",
+    "title_uk": "Пункт 7 частини 5 статті 41",
+    "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+    "scheme": "LAW922"
+   },
+   "volumeCuts": {
+    "description_en": "Reduction of the procurement's volume, particularly taking into account the actual expenditures of the procuring entity",
+    "title_en": "Clause 1, Part 5, Article 41",
+    "description_uk": "Зменшення обсягів закупівлі, зокрема з урахуванням фактичного обсягу видатків замовника",
+    "title_uk": "Пункт 1 частини 5 статті 41",
+    "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+    "scheme": "LAW922"
+   }
+  },
+  "items": [
+   {
+    "id": "bf569ad490144554aac279722595aded",
+    "description": "Корпоративні права ТОВ «БМ Проект», цілісний майновий комплекс ПрАТ «Сегежа Оріана Україна», рухоме майно ТОВ «Сегежа Пекеджинг Україна»",
+    "description_en": "Corporate rights of LLC “BM Proekt”, the integrated property complex of PJSC “Segezha Oriana Ukraine”, and movable property of LLC “Segezha Packaging Ukraine”.",
+    "unit": {
+     "name": "послуга",
+     "code": "E48"
+    },
+    "quantity": 1,
+    "relatedLot": "a34163b91a4a498895c91f26d3f1d974",
+    "classification": {
+     "scheme": "ДК021",
+     "id": "99999999-9",
+     "description": "Не відображене в інших розділах"
+    },
+    "deliveryDate": {
+     "endDate": "2032-02-29T00:00:00+02:00"
+    },
+    "deliveryAddress": {
+     "locality": "Відповідно до документації",
+     "countryName": "Україна"
+    }
+   }
+  ],
+  "enquiryPeriod": {
+   "startDate": "2026-12-24T15:35:55.256429+02:00",
+   "endDate": "2027-01-12T00:00:00+02:00",
+   "clarificationsUntil": "2027-01-19T00:00:00+02:00",
+   "invalidationDate": "2026-12-24T15:36:15.603410+02:00"
+  },
+  "tenderPeriod": {
+   "startDate": "2026-12-24T15:35:55.256429+02:00",
+   "endDate": "2027-01-22T00:00:00+02:00"
+  },
+  "submissionMethod": "electronicAuction",
+  "awardCriteria": "ratedCriteria",
+  "procuringEntity": {
+   "name": "НАЦІОНАЛЬНЕ АГЕНТСТВО УКРАЇНИ З ПИТАНЬ ВИЯВЛЕННЯ,РОЗШУКУ ТА УПРАВЛІННЯ АКТИВАМИ,ОДЕРЖАНИМИ ВІД КОРУПЦІЙНИХ ТА ІНШИХ ЗЛОЧИНІВ",
+   "name_en": "Natsionalne agentstvo Ukrainy z pytan vyiavlennia, rozshuku ta upravlinnia aktyvamy, oderzhanymy vid koruptsiinykh ta inshykh zlochyniv",
+   "identifier": {
+    "scheme": "UA-EDR",
+    "id": "41037901",
+    "legalName": "НАЦІОНАЛЬНЕ АГЕНТСТВО УКРАЇНИ З ПИТАНЬ ВИЯВЛЕННЯ,РОЗШУКУ ТА УПРАВЛІННЯ АКТИВАМИ,ОДЕРЖАНИМИ ВІД КОРУПЦІЙНИХ ТА ІНШИХ ЗЛОЧИНІВ",
+    "legalName_en": "Natsionalne agentstvo Ukrainy z pytan vyiavlennia, rozshuku ta upravlinnia aktyvamy, oderzhanymy vid koruptsiinykh ta inshykh zlochyniv"
+   },
+   "address": {
+    "streetAddress": "ВУЛИЦЯ БОРИСА ГРІНЧЕНКА, будинок 1",
+    "locality": "Київ",
+    "region": "Київська область",
+    "postalCode": "01001",
+    "countryName": "Україна"
+   },
+   "kind": "authority"
+  },
+  "lots": [
+   {
+    "id": "a34163b91a4a498895c91f26d3f1d974",
+    "date": "2026-12-24T15:35:55.256429+02:00",
+    "title": "Лот 1. Корпоративні права ТОВ «БМ Проект», цілісний майновий комплекс ПрАТ «Сегежа Оріана Україна», рухоме майно ТОВ «Сегежа Пекеджинг Україна»",
+    "title_en": "Lot 1. Corporate rights of LLC “BM Proekt”, the integrated property complex of PJSC “Segezha Oriana Ukraine”, and movable property of LLC “Segezha Packaging Ukraine”.",
+    "status": "active",
+    "value": {
+     "amountPercentage": 100
+    },
+    "minimalStep": {
+     "amountPercentage": 10
+    },
+    "minExpectedIncome": {
+     "amount": 1908330.3,
+     "currency": "UAH",
+     "valueAddedTaxIncluded": false
+    },
+    "auctionPeriod": {
+     "startDate": "2027-02-05T13:45:26.575000+02:00",
+     "shouldStartAfter": "2027-02-05T00:00:00+02:00"
+    }
+   }
+  ],
+  "procurementMethodType": "complexAsset.arma",
+  "noticePublicationDate": "2026-12-24T15:36:15.603410+02:00",
+  "id": "4a3177c6f6d54a22a2044ef31c7161ca"
+ }
+}
