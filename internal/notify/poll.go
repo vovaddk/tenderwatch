@@ -165,7 +165,7 @@ func (p *Poller) press(ctx context.Context, tx pgx.Tx, chat int64, data string) 
 	}
 	var channel, owner int64
 	var lang string
-	err := tx.QueryRow(ctx, `SELECT c.id, coalesce(c.owner_id, 0), c.lang FROM channels c WHERE c.chat_id = $1
+	err := tx.QueryRow(ctx, `SELECT c.id, coalesce(c.owner_id, 0), c.lang FROM channels c WHERE c.chat_id = $1 AND c.enabled
 		AND EXISTS (SELECT FROM notifications n WHERE n.channel_id = c.id AND n.tender_id = $2) ORDER BY c.id LIMIT 1`, chat, id).Scan(&channel, &owner, &lang)
 	w := i18n.Printer{Lang: lang, Loc: time.UTC}
 	if errors.Is(err, pgx.ErrNoRows) {

@@ -674,6 +674,49 @@ func TestDeletedPersonsChatFallsSilent(t *testing.T) {
 	}
 }
 
+// The channel changes hands while a message is on its way. The late answer is
+// about the old chat and must not touch the new one, or bring the old one back.
+func TestLateAnswerDoesNotTouchANewChat(t *testing.T) {
+	for _, c := range []struct {
+		name  string
+		fault fake.Fault
+		chat  string
+	}{
+		{"group moved, channel cut off", fake.Migrated, "NULL"},
+		{"group moved, channel linked elsewhere", fake.Migrated, "200"},
+		{"old chat blocked the bot, channel linked elsewhere", fake.Forbidden, "200"},
+	} {
+		t.Run(c.name, func(t *testing.T) {
+			w := found(t)
+			w.Telegram.Fail(c.fault)
+			w.Sender.BeforeSend = func() {
+				if _, err := w.DB.Exec(ctx, `UPDATE channels SET chat_id = `+c.chat); err != nil {
+					t.Error(err)
+				}
+			}
+			step(w)
+			if w.Count(`SELECT count(*) FROM channels WHERE enabled AND error IS NULL AND chat_id IS NOT DISTINCT FROM `+c.chat) != 1 {
+				t.Error("the answer about the old chat changed the channel")
+			}
+		})
+	}
+}
+
+func TestSwitchedOffChannelDoesNotDecide(t *testing.T) {
+	w := found(t)
+	w.Send()
+	if _, err := w.DB.Exec(ctx, `UPDATE channels SET enabled = false`); err != nil {
+		t.Fatal(err)
+	}
+	w.Telegram.Press(5, 100, "take:"+id(1))
+	if err := w.Poller.Step(ctx); err != nil {
+		t.Fatal(err)
+	}
+	if e, err := w.Board.Get(ctx, id(1)); err != nil || e.State != "new" {
+		t.Errorf("the tender moved to %q (%v)", e.State, err)
+	}
+}
+
 // Somebody presses "take" in the middle of a rule's removal. Whichever comes
 // first, a taken tender must keep its link to the rule: alerts travel by it.
 func TestTakenWhileItsRuleIsDeleted(t *testing.T) {

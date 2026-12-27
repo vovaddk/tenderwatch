@@ -360,8 +360,9 @@ func (s *Sender) settle(ctx context.Context, o *outgoing, c *channel, r Result) 
 			}
 			return errors.Join(put("sent", now), hold(s.Pace, 0))
 		case NotSent:
-			// This attempt did not count: nothing left our side.
-			if _, err := tx.Exec(ctx, `UPDATE channels SET chat_id = $2 WHERE id = $1 AND $2 <> 0`, c.id, r.MovedTo); err != nil {
+			// This attempt did not count: nothing left our side. The channel follows
+			// a moved group only if it was not linked elsewhere or cut off meanwhile.
+			if _, err := tx.Exec(ctx, `UPDATE channels SET chat_id = $2 WHERE id = $1 AND chat_id = $3 AND $2 <> 0`, c.id, r.MovedTo, c.chat); err != nil {
 				return err
 			}
 			switch {
@@ -374,7 +375,7 @@ func (s *Sender) settle(ctx context.Context, o *outgoing, c *channel, r Result) 
 		case Refused:
 			return errors.Join(put("failed", now), hold(s.Pace, 0))
 		case ChatGone:
-			if _, err := tx.Exec(ctx, `UPDATE channels SET enabled = false, error = $2 WHERE id = $1`, c.id, r.Err); err != nil {
+			if _, err := tx.Exec(ctx, `UPDATE channels SET enabled = false, error = $2 WHERE id = $1 AND chat_id = $3`, c.id, r.Err, c.chat); err != nil {
 				return err
 			}
 			return put("failed", now)

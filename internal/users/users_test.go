@@ -72,6 +72,70 @@ func TestAccounts(t *testing.T) {
 	}
 }
 
+// A password is reset while somebody signs in, or changes it, with the old one.
+// The reset is caught before its commit, so the old hash has already been read.
+func TestOldPasswordLosesToAReset(t *testing.T) {
+	t.Parallel()
+	for name, act := range map[string]func(context.Context, *Service, int64) error{
+		"sign in": func(ctx context.Context, s *Service, _ int64) error {
+			_, err := s.Login(ctx, "olena", "long enough", "1.1.1.1")
+			return err
+		},
+		"change": func(ctx context.Context, s *Service, id int64) error {
+			return s.ChangePassword(ctx, id, "long enough", "chosen by a thief", "")
+		},
+	} {
+		t.Run(name, func(t *testing.T) {
+			t.Parallel()
+			ctx, cancel := context.WithTimeout(context.Background(), time.Minute)
+			defer cancel()
+			s := &Service{DB: testdb.New(t), Now: time.Now}
+			id, err := s.Create(ctx, "olena", "Олена", "long enough", "uk")
+			if err != nil {
+				t.Fatal(err)
+			}
+			fresh, err := hashPassword(ctx, "another secret")
+			if err != nil {
+				t.Fatal(err)
+			}
+			reset, err := s.DB.Begin(ctx)
+			if err != nil {
+				t.Fatal(err)
+			}
+			defer func() { _ = reset.Rollback(context.Background()) }()
+			if _, err := reset.Exec(ctx, `UPDATE users SET pass_hash = $2 WHERE id = $1`, id, fresh); err != nil {
+				t.Fatal(err)
+			}
+			result := make(chan error, 1)
+			go func() { result <- act(ctx, s, id) }()
+			for waits := false; !waits; time.Sleep(10 * time.Millisecond) {
+				select {
+				case err := <-result:
+					t.Fatalf("did not wait for the reset: %v", err)
+				default:
+				}
+				if err := s.DB.QueryRow(ctx, `SELECT EXISTS (SELECT FROM pg_stat_activity WHERE datname = current_database() AND wait_event_type = 'Lock')`).Scan(&waits); err != nil {
+					t.Fatal(err)
+				}
+			}
+			if err := reset.Commit(ctx); err != nil {
+				t.Fatal(err)
+			}
+			if err := <-result; !errors.Is(err, ErrDenied) {
+				t.Errorf("the old password still worked: %v", err)
+			}
+			var sessions int
+			var stored string
+			if err := s.DB.QueryRow(ctx, `SELECT (SELECT count(*) FROM sessions), pass_hash FROM users`).Scan(&sessions, &stored); err != nil {
+				t.Fatal(err)
+			}
+			if sessions != 0 || stored != fresh {
+				t.Errorf("%d sessions, the reset password is kept: %v", sessions, stored == fresh)
+			}
+		})
+	}
+}
+
 func TestDamagedHash(t *testing.T) {
 	for _, stored := range []string{"", "damaged", "argon2id.*.*"} {
 		if ok, err := checkPassword(context.Background(), "x", stored); ok || err == nil {

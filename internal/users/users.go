@@ -207,8 +207,16 @@ func (s *Service) Login(ctx context.Context, login, password, from string) (stri
 	}
 	s.throttle.forget(key)
 	token, hash := newToken()
-	if _, err := s.DB.Exec(ctx, `INSERT INTO sessions (token_hash, user_id, expires_at) VALUES ($1, $2, $3)`, hash, id, now.Add(SessionTime)); err != nil {
+	// The password may have been changed while it was being compared. A session
+	// is made only for the hash that was compared, and the row lock puts the two
+	// in order: a change that comes later will find this session and close it.
+	made, err := s.DB.Exec(ctx, `INSERT INTO sessions (token_hash, user_id, expires_at)
+		SELECT $1, id, $3 FROM users WHERE id = $2 AND pass_hash = $4 FOR SHARE`, hash, id, now.Add(SessionTime), stored)
+	if err != nil {
 		return "", err
+	}
+	if made.RowsAffected() == 0 {
+		return "", ErrDenied
 	}
 	return token, nil
 }
@@ -251,7 +259,7 @@ func (s *Service) ChangePassword(ctx context.Context, id int64, old, fresh, keep
 		return err
 	}
 	s.throttle.forget(key)
-	return s.setPassword(ctx, id, fresh, digest(keepToken))
+	return s.setPassword(ctx, id, stored, fresh, digest(keepToken))
 }
 
 // Delete removes an account with its sessions and calendar address. Tenders the
@@ -290,19 +298,26 @@ func (s *Service) ResetPassword(ctx context.Context, login, fresh string) error 
 	if err != nil {
 		return err
 	}
-	return s.setPassword(ctx, id, fresh, nil)
+	return s.setPassword(ctx, id, "", fresh, nil)
 }
 
-func (s *Service) setPassword(ctx context.Context, id int64, fresh string, keep []byte) error {
+// setPassword replaces the password. When was is not empty, it must still be the
+// stored hash: somebody who proved the old password must not undo a reset that
+// happened meanwhile.
+func (s *Service) setPassword(ctx context.Context, id int64, was, fresh string, keep []byte) error {
 	hash, err := hashPassword(ctx, fresh)
 	if err != nil {
 		return err
 	}
 	return pgx.BeginFunc(ctx, s.DB, func(tx pgx.Tx) error {
-		if _, err := tx.Exec(ctx, `UPDATE users SET pass_hash = $2, calendar_hash = NULL WHERE id = $1`, id, hash); err != nil {
+		done, err := tx.Exec(ctx, `UPDATE users SET pass_hash = $2, calendar_hash = NULL WHERE id = $1 AND ($3 = '' OR pass_hash = $3)`, id, hash, was)
+		if err != nil {
 			return err
 		}
-		_, err := tx.Exec(ctx, `DELETE FROM sessions WHERE user_id = $1 AND token_hash IS DISTINCT FROM $2`, id, keep)
+		if done.RowsAffected() == 0 {
+			return ErrDenied
+		}
+		_, err = tx.Exec(ctx, `DELETE FROM sessions WHERE user_id = $1 AND token_hash IS DISTINCT FROM $2`, id, keep)
 		return err
 	})
 }
