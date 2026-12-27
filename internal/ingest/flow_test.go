@@ -7,6 +7,7 @@ import (
 	"math/rand/v2"
 	"strings"
 	"sync"
+	"sync/atomic"
 	"testing"
 	"time"
 
@@ -455,10 +456,20 @@ func TestRuleSavedWhileATenderIsBeingStored(t *testing.T) {
 // tender arrives and no message is sent twice.
 func TestChaos(t *testing.T) {
 	t.Parallel()
+	// Without this the test could pass because nothing bad ever happened. How
+	// often one seed dies depends on the speed of the machine, so all count together.
+	var after, before atomic.Int64
+	t.Cleanup(func() {
+		if after.Load() == 0 || before.Load() == 0 {
+			t.Errorf("the process died %d times after a delivery and %d times before a request", after.Load(), before.Load())
+		}
+	})
 	for seed := range uint64(6) {
 		t.Run(fmt.Sprint("seed ", seed), func(t *testing.T) {
 			t.Parallel()
-			chaos(t, rand.New(rand.NewPCG(seed, 7)))
+			delivered, early := chaos(t, rand.New(rand.NewPCG(seed, 7)))
+			after.Add(int64(delivered))
+			before.Add(int64(early))
 		})
 	}
 }
@@ -481,7 +492,8 @@ func (b *deadlyBot) Send(ctx context.Context, m notify.Message) notify.Result {
 	return r
 }
 
-func chaos(t *testing.T, rnd *rand.Rand) {
+// chaos returns how many times the process died after a delivery and before a request.
+func chaos(t *testing.T, rnd *rand.Rand) (int, int) {
 	w := harness.New(t)
 	w.Ingest.PageSize = 4
 	w.Rule("Енергія", power(), w.Channel("Перший", 100), w.Channel("Другий", 200))
@@ -559,10 +571,6 @@ func chaos(t *testing.T, rnd *rand.Rand) {
 		w.Clock.Add(16 * time.Minute)
 	}
 
-	// Without this the test could pass because nothing bad ever happened.
-	if bot.deaths == 0 || early == 0 {
-		t.Errorf("the process died %d times after a delivery and %d times before a request", bot.deaths, early)
-	}
 	if got := w.Count(`SELECT count(*) FROM tenders`); got != n {
 		t.Errorf("stored %d tenders, want %d", got, n)
 	}
@@ -586,4 +594,5 @@ func chaos(t *testing.T, rnd *rand.Rand) {
 		t.Errorf("%d marked as sent, only %d arrived", sent, len(arrived))
 	}
 	t.Logf("sent %d, unknown %d, really arrived %d; deaths after delivery %d, before a request %d", sent, unknown, len(arrived), bot.deaths, early)
+	return bot.deaths, early
 }
